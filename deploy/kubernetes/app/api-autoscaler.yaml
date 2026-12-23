@@ -1,0 +1,12 @@
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: gateway-api
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: gateway-api }
+  minReplicas: 3
+  # Each pod opens up to 20 database connections. See docs/system-design.md before raising this.
+  maxReplicas: 8
+  metrics:
+    - type: Resource
+      resource: { name: cpu, target: { type: Utilization, averageUtilization: 60 } }

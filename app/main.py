@@ -1,19 +1,29 @@
 """FastAPI app factory + middleware wiring."""
 
 from fastapi import FastAPI
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import ORJSONResponse
-from prometheus_client import make_asgi_app
+from starlette.exceptions import HTTPException
 
-from app.api.v1.router import api_router
-from app.core.config import settings
-from app.core.exceptions import AppException, app_exception_handler, unhandled_exception_handler
-from app.core.lifespan import lifespan
-from app.core.middleware import (
+from app.api.api_router import api_router
+from app.api.health_routes import router as health_router
+from app.api.metrics_routes import router as metrics_router
+from app.core.application_lifespan import lifespan
+from app.core.exceptions import AppException
+from app.core.observability.http_middleware import (
     PrometheusMiddleware,
     RequestIDMiddleware,
     RequestLoggingMiddleware,
 )
+from app.core.settings import settings
+from app.features.openai_api.openai_errors import (
+    handle_app_exception,
+    handle_http_exception,
+    handle_unexpected_error,
+    handle_validation_error,
+)
+from app.features.openai_api.openai_routes import router as openai_router
 
 
 def create_app() -> FastAPI:
@@ -46,53 +56,15 @@ def create_app() -> FastAPI:
     )
 
     # ── Exception handlers ───────────────────────────
-    app.add_exception_handler(AppException, app_exception_handler)
-    app.add_exception_handler(Exception, unhandled_exception_handler)
-
-    # ── Prometheus metrics endpoint ──────────────────
-    metrics_app = make_asgi_app()
-    app.mount("/metrics", metrics_app)
+    app.add_exception_handler(AppException, handle_app_exception)
+    app.add_exception_handler(HTTPException, handle_http_exception)
+    app.add_exception_handler(RequestValidationError, handle_validation_error)
+    app.add_exception_handler(Exception, handle_unexpected_error)
 
     # ── Routes ───────────────────────────────────────
     app.include_router(api_router)
-
-    # ── Deep health check ────────────────────────────
-    @app.get("/health")
-    async def health():
-        """Deep health check — pings Postgres, Redis, and reports service info."""
-        import time
-        from app.db.session import engine
-
-        checks = {"service": settings.APP_NAME, "version": "0.2.0"}
-
-        # Redis check
-        try:
-            redis = app.state.redis
-            await redis.ping()
-            checks["redis"] = "ok"
-        except Exception as e:
-            checks["redis"] = f"error: {e}"
-
-        # Postgres check
-        try:
-            async with engine.connect() as conn:
-                await conn.execute(__import__("sqlalchemy").text("SELECT 1"))
-            checks["postgres"] = "ok"
-        except Exception as e:
-            checks["postgres"] = f"error: {e}"
-
-        # Provider registry
-        try:
-            registry = app.state.registry
-            checks["providers_loaded"] = len(registry.providers)
-        except Exception:
-            checks["providers_loaded"] = 0
-
-        overall = all(
-            checks.get(k) == "ok" for k in ("redis", "postgres")
-        )
-        checks["status"] = "healthy" if overall else "degraded"
-
-        return checks
+    app.include_router(openai_router)
+    app.include_router(health_router)
+    app.include_router(metrics_router)
 
     return app

@@ -1,0 +1,28 @@
+# Runs before each rollout. The changelog comes from the app image being deployed,
+# so the schema and the code always match.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: gateway-migration
+spec:
+  backoffLimit: 1
+  activeDeadlineSeconds: 600
+  template:
+    spec:
+      restartPolicy: Never
+      initContainers:
+        - name: copy-changelog
+          image: gateway-image
+          command: ["cp", "-r", "/app/app/db/liquibase/changelog/.", "/changelog/"]
+          volumeMounts: [{ name: changelog, mountPath: /changelog }]
+      containers:
+        - name: liquibase
+          image: liquibase/liquibase:4.33.0
+          args: ["update"]
+          env:
+            - { name: LIQUIBASE_COMMAND_CHANGELOG_FILE, value: db.changelog-master.yaml }
+            - { name: LIQUIBASE_SEARCH_PATH, value: /liquibase/changelog }
+          # LIQUIBASE_COMMAND_URL, LIQUIBASE_COMMAND_USERNAME, LIQUIBASE_COMMAND_PASSWORD
+          envFrom: [{ secretRef: { name: gateway-migration-env } }]
+          volumeMounts: [{ name: changelog, mountPath: /liquibase/changelog }]
+      volumes: [{ name: changelog, emptyDir: {} }]

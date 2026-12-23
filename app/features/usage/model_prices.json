@@ -1,0 +1,5816 @@
+{
+ "anthropic": {
+  "claude-3-5-haiku-20241022": {
+   "input_token": 8e-07,
+   "output_token": 4e-06
+  },
+  "claude-fable-5": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "claude-fable-5-1": {
+   "input_token": 1e-05,
+   "cached_input_token": 2.5e-07,
+   "output_token": 5e-05
+  },
+  "claude-fable-5-2": {
+   "input_token": 8e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 4e-05
+  },
+  "claude-haiku-4-5": {
+   "input_token": 1e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 5e-06
+  },
+  "claude-haiku-4-5-20251001": {
+   "input_token": 1e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 5e-06
+  },
+  "claude-haiku-5-5": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 5e-07
+  },
+  "claude-mythos-5": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "claude-mythos-5-1": {
+   "input_token": 1e-05,
+   "cached_input_token": 2.5e-07,
+   "output_token": 5e-05
+  },
+  "claude-mythos-5-2": {
+   "input_token": 8e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 4e-05
+  },
+  "claude-mythos-preview": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "claude-opus-4-20250514": {
+   "input_token": 1.5e-05,
+   "output_token": 7.5e-05
+  },
+  "claude-opus-4-5": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-5-20251101": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-6": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-6-20260205": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-7": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-7-20260416": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-4-8": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-5": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "claude-opus-5-5": {
+   "input_token": 4e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-05
+  },
+  "claude-opus-5-6": {
+   "input_token": 4e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-05
+  },
+  "claude-sonnet-4-20250514": {
+   "input_token": 3e-06,
+   "output_token": 1.5e-05
+  },
+  "claude-sonnet-4-5": {
+   "input_token": 3e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 1.5e-05
+  },
+  "claude-sonnet-4-5-20250929": {
+   "input_token": 3e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 1.5e-05
+  },
+  "claude-sonnet-4-6": {
+   "input_token": 3e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 1.5e-05
+  },
+  "claude-sonnet-5": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1e-05
+  },
+  "claude-sonnet-5-5": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  },
+  "claude-sonnet-5-6": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  }
+ },
+ "cohere": {
+  "c4ai-aya-expanse-32b": {
+   "input_token": 5e-07,
+   "output_token": 1.5e-06
+  },
+  "command-a-03-2025": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "command-a-plus-05-2026": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "command-a-reasoning-08-2025": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "command-a-translate-08-2025": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "command-a-vision-07-2025": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "command-nightly": {
+   "input_token": 1e-06,
+   "output_token": 2e-06
+  },
+  "command-r": {
+   "input_token": 1.5e-07,
+   "output_token": 6e-07
+  },
+  "command-r-08-2024": {
+   "input_token": 1.5e-07,
+   "output_token": 6e-07
+  },
+  "command-r-plus": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "command-r-plus-08-2024": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "command-r7b-12-2024": {
+   "input_token": 3.75e-08,
+   "output_token": 1.5e-07
+  },
+  "embed-english-light-v3.0": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "embed-english-v3.0": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "embed-multilingual-light-v3.0": {
+   "input_token": 0.0001,
+   "output_token": 0.0
+  },
+  "embed-multilingual-v3.0": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "embed-v4.0": {
+   "input_token": 1.2e-07,
+   "output_token": 0.0
+  },
+  "embed-v5.0-fast": {
+   "input_token": 8e-08,
+   "output_token": 0.0
+  },
+  "embed-v5.0-pro": {
+   "input_token": 1.2e-07,
+   "output_token": 0.0
+  },
+  "north-mini-code-1.0": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "north-small-translate-1.0": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-english-v3.0": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-multilingual-v3.0": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-v3.5": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-v4.0-fast": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-v4.0-pro": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "rerank-v5.0-fast": {
+   "input_token": 2e-08,
+   "output_token": 0.0
+  },
+  "rerank-v5.0-pro": {
+   "input_token": 5e-08,
+   "output_token": 0.0
+  }
+ },
+ "deepseek": {
+  "deepseek-chat": {
+   "input_token": 2.8e-07,
+   "cached_input_token": 2.8e-08,
+   "output_token": 4.2e-07
+  },
+  "deepseek-coder": {
+   "input_token": 1.4e-07,
+   "cached_input_token": 1.4e-08,
+   "output_token": 2.8e-07
+  },
+  "deepseek-flash": {
+   "input_token": 3e-07,
+   "cached_input_token": 6e-09,
+   "output_token": 1.2e-06
+  },
+  "deepseek-r1": {
+   "input_token": 5.5e-07,
+   "cached_input_token": 1.4e-07,
+   "output_token": 2.19e-06
+  },
+  "deepseek-reasoner": {
+   "input_token": 2.8e-07,
+   "cached_input_token": 2.8e-08,
+   "output_token": 4.2e-07
+  },
+  "deepseek-v3": {
+   "input_token": 2.7e-07,
+   "cached_input_token": 7e-08,
+   "output_token": 1.1e-06
+  },
+  "deepseek-v3.2": {
+   "input_token": 2.8e-07,
+   "cached_input_token": 2.8e-08,
+   "output_token": 4e-07
+  },
+  "deepseek-v4-flash": {
+   "input_token": 3e-07,
+   "cached_input_token": 6e-09,
+   "output_token": 1.2e-06
+  },
+  "deepseek-v4-flash-vision-exp": {
+   "input_token": 3e-07,
+   "cached_input_token": 6e-09,
+   "output_token": 1.2e-06
+  },
+  "deepseek-v4-pro": {
+   "input_token": 1.32e-06,
+   "cached_input_token": 4.4e-08,
+   "output_token": 3.96e-06
+  }
+ },
+ "elevenlabs": {
+  "eleven_flash_v2": {
+   "character": 4e-05
+  },
+  "eleven_flash_v2_5": {
+   "character": 4e-05
+  },
+  "eleven_multilingual_v2": {
+   "character": 8e-05
+  },
+  "eleven_turbo_v2": {
+   "character": 4e-05
+  },
+  "eleven_turbo_v2_5": {
+   "character": 4e-05
+  },
+  "eleven_v3": {
+   "character": 8e-05
+  },
+  "eleven_v3_conversational": {
+   "character": 4e-05
+  },
+  "eleven_v4": {
+   "character": 8e-05
+  },
+  "eleven_v4_turbo": {
+   "character": 4e-05
+  },
+  "scribe_v1": {
+   "audio_second": 6.11e-05
+  },
+  "scribe_v1_experimental": {
+   "audio_second": 6.11e-05
+  },
+  "scribe_v2": {
+   "audio_second": 6.11e-05
+  },
+  "scribe_v2_realtime": {
+   "audio_second": 6.1111e-05
+  },
+  "scribe_v2_realtime/keyterms": {
+   "audio_second": 1.3889e-05
+  },
+  "scribe_v3_live": {
+   "audio_second": 6.1111e-05
+  },
+  "scribe_v3_live/keyterms": {
+   "audio_second": 1.3889e-05
+  }
+ },
+ "fal": {
+  "alibaba/happy-horse/image-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/happy-horse/reference-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/happy-horse/text-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/happy-horse/v1.1/image-to-video": {
+   "video_second": 0.18
+  },
+  "alibaba/happy-horse/v1.1/reference-to-video": {
+   "video_second": 0.18
+  },
+  "alibaba/happy-horse/v1.1/text-to-video": {
+   "video_second": 0.18
+  },
+  "alibaba/happy-wan/image-to-video": {
+   "video_second": 0.1
+  },
+  "alibaba/happy-wan/prime/image-to-video": {
+   "video_second": 0.14
+  },
+  "alibaba/happy-wan/prime/text-to-video": {
+   "video_second": 0.14
+  },
+  "alibaba/happy-wan/text-to-video": {
+   "video_second": 0.1
+  },
+  "alibaba/happy-wan/us/prime/image-to-video": {
+   "video_second": 0.14
+  },
+  "alibaba/happy-wan/us/prime/text-to-video": {
+   "video_second": 0.14
+  },
+  "alibaba/wan-3.0-prime/image-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/wan-3.0-prime/reference-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/wan-3.0-prime/text-to-video": {
+   "video_second": 0.28
+  },
+  "alibaba/wan-3.0/image-to-video": {
+   "video_second": 0.2
+  },
+  "alibaba/wan-3.0/reference-to-video": {
+   "video_second": 0.2
+  },
+  "alibaba/wan-3.0/text-to-video": {
+   "video_second": 0.2
+  },
+  "blackforestlabs/flux-3-max/image-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3-max/keyframes-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3-max/text-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3.1/edit-image": {
+   "image": 0.03
+  },
+  "blackforestlabs/flux-3.1/fast/edit-image": {
+   "image": 0.015
+  },
+  "blackforestlabs/flux-3.1/fast/image-to-video": {
+   "video_second": 0.05
+  },
+  "blackforestlabs/flux-3.1/fast/reference-to-video": {
+   "video_second": 0.055
+  },
+  "blackforestlabs/flux-3.1/fast/text-to-image": {
+   "image": 0.015
+  },
+  "blackforestlabs/flux-3.1/fast/text-to-video": {
+   "video_second": 0.05
+  },
+  "blackforestlabs/flux-3.1/image-to-video": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-3.1/reference-to-video": {
+   "video_second": 0.065
+  },
+  "blackforestlabs/flux-3.1/text-to-image": {
+   "image": 0.03
+  },
+  "blackforestlabs/flux-3.1/text-to-video": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-3/draft-enhance": {
+   "video_second": 0.29
+  },
+  "blackforestlabs/flux-3/edit-image": {
+   "image": 0.048
+  },
+  "blackforestlabs/flux-3/edit-video": {
+   "video_second": 0.03
+  },
+  "blackforestlabs/flux-3/extend-video": {
+   "video_second": 0.41
+  },
+  "blackforestlabs/flux-3/extend-video/draft": {
+   "video_second": 0.12
+  },
+  "blackforestlabs/flux-3/first-last-frame-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3/first-last-frame-to-video/draft": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-3/image-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3/image-to-video/draft": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-3/keyframes-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3/keyframes-to-video/draft": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-3/klein/base/edit-image/lora": {
+   "image": 0.035
+  },
+  "blackforestlabs/flux-3/klein/base/text-to-image/lora": {
+   "image": 0.035
+  },
+  "blackforestlabs/flux-3/klein/edit-image": {
+   "image": 0.009
+  },
+  "blackforestlabs/flux-3/klein/edit-image/lora": {
+   "image": 0.012
+  },
+  "blackforestlabs/flux-3/klein/text-to-image": {
+   "image": 0.009
+  },
+  "blackforestlabs/flux-3/klein/text-to-image/lora": {
+   "image": 0.012
+  },
+  "blackforestlabs/flux-3/text-to-image": {
+   "image": 0.048
+  },
+  "blackforestlabs/flux-3/text-to-video": {
+   "video_second": 0.17
+  },
+  "blackforestlabs/flux-3/text-to-video/draft": {
+   "video_second": 0.06
+  },
+  "blackforestlabs/flux-video-upscale": {
+   "video_second": 0.474
+  },
+  "bria/bria_video_eraser/erase/keypoints": {
+   "video_second": 0.14
+  },
+  "bria/bria_video_eraser/erase/mask": {
+   "video_second": 0.14
+  },
+  "bria/bria_video_eraser/erase/prompt": {
+   "video_second": 0.14
+  },
+  "bria/embed-product": {
+   "image": 0.04
+  },
+  "bria/extract-object": {
+   "image": 0.02
+  },
+  "bria/fibo-2/edit": {
+   "image": 0.04
+  },
+  "bria/fibo-2/generate": {
+   "image": 0.04
+  },
+  "bria/fibo-bbq-preview/generate": {
+   "image": 0.04
+  },
+  "bria/fibo-edit-1.5/edit": {
+   "image": 0.04
+  },
+  "bria/fibo-edit-1.5/expand": {
+   "image": 0.04
+  },
+  "bria/fibo-edit-1.5/product-holding": {
+   "image": 0.04
+  },
+  "bria/fibo-edit-1.5/virtual-try-on": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/add_object_by_text": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/blend": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/colorize": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/edit": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/erase_by_text": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/relight": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/replace_object_by_text": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/reseason": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/restore": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/restyle": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/rewrite_text": {
+   "image": 0.04
+  },
+  "bria/fibo-edit/sketch_to_colored_image": {
+   "image": 0.04
+  },
+  "bria/fibo-gen-1.5/text-to-image": {
+   "image": 0.04
+  },
+  "bria/fibo-lite/generate": {
+   "image": 0.036
+  },
+  "bria/fibo/generate": {
+   "image": 0.04
+  },
+  "bria/genfill/v2": {
+   "image": 0.04
+  },
+  "bria/guided-remove-background": {
+   "image": 0.03
+  },
+  "bria/increase-resolution": {
+   "image": 0.04
+  },
+  "bria/product-dimensions": {
+   "image": 0.04
+  },
+  "bria/replace-background": {
+   "image": 0.04
+  },
+  "bria/rmbg-3": {
+   "image": 0.018
+  },
+  "bria/text-to-image/3.2": {
+   "image": 0.0398
+  },
+  "bria/upscale/creative": {
+   "image": 0.04
+  },
+  "bria/upscale/image/exact": {
+   "image": 0.08
+  },
+  "bria/video/background-removal": {
+   "video_second": 0.14
+  },
+  "bria/video/background-removal/green-screen-despill": {
+   "video_second": 0.05
+  },
+  "bria/video/background-removal/realtime": {
+   "video_second": 0.0042
+  },
+  "bria/video/background-removal/v3": {
+   "video_second": 0.05
+  },
+  "bria/video/erase/keypoints": {
+   "video_second": 0.14
+  },
+  "bria/video/erase/mask": {
+   "video_second": 0.14
+  },
+  "bria/video/erase/prompt": {
+   "video_second": 0.14
+  },
+  "bria/video/increase-resolution": {
+   "video_second": 0.14
+  },
+  "bytedance/omnihuman/v2": {
+   "video_second": 0.105
+  },
+  "bytedance/seed-audio-1.5/video-translation": {
+   "video_second": 0.015
+  },
+  "bytedance/seedance-2.0/fast/image-to-video": {
+   "video_second": 0.2419
+  },
+  "bytedance/seedance-2.0/fast/reference-to-video": {
+   "video_second": 0.2419
+  },
+  "bytedance/seedance-2.0/fast/text-to-video": {
+   "video_second": 0.2419
+  },
+  "bytedance/seedance-2.0/image-to-video": {
+   "video_second": 0.3034
+  },
+  "bytedance/seedance-2.0/mini/image-to-video": {
+   "video_second": 0.1547
+  },
+  "bytedance/seedance-2.0/mini/reference-to-video": {
+   "video_second": 0.007
+  },
+  "bytedance/seedance-2.0/mini/text-to-video": {
+   "video_second": 0.1547
+  },
+  "bytedance/seedance-2.0/reference-to-video": {
+   "video_second": 0.3034
+  },
+  "bytedance/seedance-2.0/text-to-video": {
+   "video_second": 0.3034
+  },
+  "bytedance/seedance-2.0/us/image-to-video": {
+   "video_second": 0.3034
+  },
+  "bytedance/seedance-2.0/us/reference-to-video": {
+   "video_second": 0.37
+  },
+  "bytedance/seedance-2.0/us/text-to-video": {
+   "video_second": 0.37
+  },
+  "bytedance/seedance-2.5/flash/image-to-video": {
+   "video_second": 0.3094
+  },
+  "bytedance/seedance-2.5/flash/reference-to-video": {
+   "video_second": 0.3094
+  },
+  "bytedance/seedance-2.5/flash/text-to-video": {
+   "video_second": 0.3094
+  },
+  "bytedance/seedance-2.5/image-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.5/reference-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.5/text-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.5/us/draft/complete": {
+   "video_second": 1.164
+  },
+  "bytedance/seedance-2.5/us/image-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.5/us/reference-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.5/us/text-to-video": {
+   "video_second": 0.473
+  },
+  "bytedance/seedance-2.6/flash/image-to-video": {
+   "video_second": 0.20304
+  },
+  "bytedance/seedance-2.6/flash/text-to-video": {
+   "video_second": 0.20304
+  },
+  "bytedance/seedance-2.6/image-to-video": {
+   "video_second": 0.50544
+  },
+  "bytedance/seedance-2.6/text-to-video": {
+   "video_second": 0.50544
+  },
+  "bytedance/seedream/v5.5/edit": {
+   "image": 0.0645
+  },
+  "bytedance/seedream/v5.5/layerize": {
+   "image": 0.0405
+  },
+  "bytedance/seedream/v5.5/text-to-image": {
+   "image": 0.0525
+  },
+  "bytedance/seedream/v5/flash/edit": {
+   "image": 0.027
+  },
+  "bytedance/seedream/v5/flash/layerize": {
+   "image": 0.027
+  },
+  "bytedance/seedream/v5/flash/text-to-image": {
+   "image": 0.027
+  },
+  "bytedance/seedream/v5/lite/edit": {
+   "image": 0.035
+  },
+  "bytedance/seedream/v5/lite/text-to-image": {
+   "image": 0.035
+  },
+  "bytedance/seedream/v5/pro/layerize": {
+   "image": 0.03375
+  },
+  "bytedance/seedream/v5/pro/us/edit": {
+   "image": 0.135
+  },
+  "bytedance/seedream/v5/pro/us/text-to-image": {
+   "image": 0.135
+  },
+  "clarityai/crystal-upscaler": {
+   "image": 0.016
+  },
+  "creatify/boreal": {
+   "video_second": 0.01
+  },
+  "decart/lucy-2-5/realtime": {
+   "video_second": 0.02
+  },
+  "decart/lucy-2-6/realtime": {
+   "video_second": 0.02
+  },
+  "decart/lucy-5b/image-to-video": {
+   "video": 0.15
+  },
+  "decart/lucy-restyle": {
+   "video_second": 0.01
+  },
+  "decart/lucy2-vton/realtime": {
+   "video_second": 0.02
+  },
+  "fal-ai/ai-avatar/multi": {
+   "video_second": 0.2
+  },
+  "fal-ai/ai-avatar/multi-text": {
+   "video_second": 0.2
+  },
+  "fal-ai/ai-avatar/single-text": {
+   "video_second": 0.2
+  },
+  "fal-ai/auto-caption": {
+   "video": 0.1
+  },
+  "fal-ai/bagel": {
+   "image": 0.1
+  },
+  "fal-ai/bagel/edit": {
+   "image": 0.1
+  },
+  "fal-ai/ben/v2/image": {
+   "image": 0.025
+  },
+  "fal-ai/boogu-image": {
+   "image": 0.04
+  },
+  "fal-ai/boogu-image/edit": {
+   "image": 0.04
+  },
+  "fal-ai/bria/background/remove": {
+   "image": 0.018
+  },
+  "fal-ai/bria/background/replace": {
+   "image": 0.04
+  },
+  "fal-ai/bria/eraser": {
+   "image": 0.04
+  },
+  "fal-ai/bria/expand": {
+   "image": 0.04
+  },
+  "fal-ai/bria/genfill": {
+   "image": 0.04
+  },
+  "fal-ai/bria/product-shot": {
+   "image": 0.04
+  },
+  "fal-ai/bria/reimagine": {
+   "image": 0.04
+  },
+  "fal-ai/bria/text-to-image/base": {
+   "image": 0.04
+  },
+  "fal-ai/bria/text-to-image/fast": {
+   "image": 0.028
+  },
+  "fal-ai/bria/text-to-image/hd": {
+   "image": 0.04
+  },
+  "fal-ai/bytedance-upscaler/upscale/video": {
+   "video_second": 0.0072
+  },
+  "fal-ai/bytedance/dreamactor/v2": {
+   "video_second": 0.05
+  },
+  "fal-ai/bytedance/dreamina/v3.1/text-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/bytedance/omnihuman": {
+   "video_second": 0.14
+  },
+  "fal-ai/bytedance/omnihuman/v1.5": {
+   "video_second": 0.16
+  },
+  "fal-ai/bytedance/seedream/v3/text-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/bytedance/seedream/v4.5/edit": {
+   "image": 0.04
+  },
+  "fal-ai/bytedance/seedream/v4.5/text-to-image": {
+   "image": 0.04
+  },
+  "fal-ai/bytedance/seedream/v4/edit": {
+   "image": 0.03
+  },
+  "fal-ai/bytedance/seedream/v4/text-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/clarity-upscaler": {
+   "image": 0.03
+  },
+  "fal-ai/codeformer": {
+   "image": 0.0021
+  },
+  "fal-ai/control-light": {
+   "image": 0.03
+  },
+  "fal-ai/creatify/aurora": {
+   "video_second": 0.14
+  },
+  "fal-ai/davinci-magihuman": {
+   "video_second": 0.05
+  },
+  "fal-ai/ddcolor": {
+   "image": 0.001
+  },
+  "fal-ai/depth-anything-video": {
+   "video_second": 0.04
+  },
+  "fal-ai/echomimic-v3": {
+   "video_second": 0.2
+  },
+  "fal-ai/emu-3.5-image/edit-image": {
+   "image": 0.3
+  },
+  "fal-ai/emu-3.5-image/text-to-image": {
+   "image": 0.3
+  },
+  "fal-ai/ernie-image": {
+   "image": 0.03
+  },
+  "fal-ai/ernie-image/lora": {
+   "image": 0.035
+  },
+  "fal-ai/ernie-image/lora/turbo": {
+   "image": 0.015
+  },
+  "fal-ai/ernie-image/turbo": {
+   "image": 0.01
+  },
+  "fal-ai/fashn/tryon/v1.5": {
+   "image": 0.075
+  },
+  "fal-ai/fashn/tryon/v1.6": {
+   "image": 0.075
+  },
+  "fal-ai/feynobg": {
+   "image": 0.001
+  },
+  "fal-ai/ffmpeg-api/compose": {
+   "video_second": 0.0002
+  },
+  "fal-ai/ffmpeg-api/merge-audio-video": {
+   "video_second": 0.0002
+  },
+  "fal-ai/finegrain-eraser": {
+   "image": 0.27
+  },
+  "fal-ai/finegrain-eraser/bbox": {
+   "image": 0.18
+  },
+  "fal-ai/finegrain-eraser/mask": {
+   "image": 0.13
+  },
+  "fal-ai/firered-image-edit-v1.1": {
+   "image": 0.0325
+  },
+  "fal-ai/flashhead": {
+   "video_second": 0.005
+  },
+  "fal-ai/flux-1/dev": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/dev/image-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/dev/redux": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/krea": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/krea/image-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/krea/redux": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/schnell": {
+   "image": 0.003
+  },
+  "fal-ai/flux-1/schnell/redux": {
+   "image": 0.003
+  },
+  "fal-ai/flux-1/srpo": {
+   "image": 0.025
+  },
+  "fal-ai/flux-1/srpo/image-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/flux-2": {
+   "image": 0.012
+  },
+  "fal-ai/flux-2-flex": {
+   "image": 0.05
+  },
+  "fal-ai/flux-2-flex/edit": {
+   "image": 0.05
+  },
+  "fal-ai/flux-2-lora-gallery/add-background": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/apartment-staging": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/ballpoint-pen-sketch": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/digital-comic-art": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/face-to-full-portrait": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/hdr-style": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/multiple-angles": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/realism": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/satellite-view-style": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/sepia-vintage": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-lora-gallery/virtual-tryon": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2-max": {
+   "image": 0.07
+  },
+  "fal-ai/flux-2-max/edit": {
+   "image": 0.07
+  },
+  "fal-ai/flux-2-pro": {
+   "image": 0.03
+  },
+  "fal-ai/flux-2-pro/edit": {
+   "image": 0.03
+  },
+  "fal-ai/flux-2-pro/outpaint": {
+   "image": 0.03
+  },
+  "fal-ai/flux-2/edit": {
+   "image": 0.012
+  },
+  "fal-ai/flux-2/flash": {
+   "image": 0.005
+  },
+  "fal-ai/flux-2/flash/edit": {
+   "image": 0.005
+  },
+  "fal-ai/flux-2/klein/4b": {
+   "image": 0.005
+  },
+  "fal-ai/flux-2/klein/4b/base": {
+   "image": 0.009
+  },
+  "fal-ai/flux-2/klein/4b/base/edit": {
+   "image": 0.009
+  },
+  "fal-ai/flux-2/klein/4b/base/edit/lora": {
+   "image": 0.016
+  },
+  "fal-ai/flux-2/klein/4b/base/lora": {
+   "image": 0.016
+  },
+  "fal-ai/flux-2/klein/4b/edit": {
+   "image": 0.01
+  },
+  "fal-ai/flux-2/klein/4b/edit/lora": {
+   "image": 0.01
+  },
+  "fal-ai/flux-2/klein/4b/lora": {
+   "image": 0.01
+  },
+  "fal-ai/flux-2/klein/9b": {
+   "image": 0.006
+  },
+  "fal-ai/flux-2/klein/9b/base": {
+   "image": 0.011
+  },
+  "fal-ai/flux-2/klein/9b/base/edit": {
+   "image": 0.011
+  },
+  "fal-ai/flux-2/klein/9b/base/edit/lora": {
+   "image": 0.02
+  },
+  "fal-ai/flux-2/klein/9b/base/lora": {
+   "image": 0.02
+  },
+  "fal-ai/flux-2/klein/9b/edit": {
+   "image": 0.011
+  },
+  "fal-ai/flux-2/klein/9b/edit/lora": {
+   "image": 0.015
+  },
+  "fal-ai/flux-2/klein/9b/lora": {
+   "image": 0.015
+  },
+  "fal-ai/flux-2/lora": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2/lora/edit": {
+   "image": 0.021
+  },
+  "fal-ai/flux-2/turbo": {
+   "image": 0.008
+  },
+  "fal-ai/flux-2/turbo/edit": {
+   "image": 0.008
+  },
+  "fal-ai/flux-general": {
+   "image": 0.075
+  },
+  "fal-ai/flux-general/image-to-image": {
+   "image": 0.075
+  },
+  "fal-ai/flux-general/inpainting": {
+   "image": 0.075
+  },
+  "fal-ai/flux-kontext-lora": {
+   "image": 0.035
+  },
+  "fal-ai/flux-kontext-lora/inpaint": {
+   "image": 0.035
+  },
+  "fal-ai/flux-kontext-lora/text-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/flux-kontext/dev": {
+   "image": 0.025
+  },
+  "fal-ai/flux-krea-lora": {
+   "image": 0.035
+  },
+  "fal-ai/flux-krea-lora/image-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/flux-krea-lora/inpainting": {
+   "image": 0.035
+  },
+  "fal-ai/flux-krea-lora/stream": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora-canny": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora-depth": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora-fill": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora/image-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora/inpainting": {
+   "image": 0.035
+  },
+  "fal-ai/flux-lora/stream": {
+   "image": 0.035
+  },
+  "fal-ai/flux-pro/kontext": {
+   "image": 0.04
+  },
+  "fal-ai/flux-pro/kontext/max": {
+   "image": 0.08
+  },
+  "fal-ai/flux-pro/kontext/max/multi": {
+   "image": 0.08
+  },
+  "fal-ai/flux-pro/kontext/max/text-to-image": {
+   "image": 0.08
+  },
+  "fal-ai/flux-pro/kontext/multi": {
+   "image": 0.04
+  },
+  "fal-ai/flux-pro/kontext/text-to-image": {
+   "image": 0.04
+  },
+  "fal-ai/flux-pro/v1.1": {
+   "image": 0.04
+  },
+  "fal-ai/flux-pro/v1.1-ultra": {
+   "image": 0.06
+  },
+  "fal-ai/flux-pro/v1.1-ultra-finetuned": {
+   "image": 0.07
+  },
+  "fal-ai/flux-pro/v1.1-ultra/redux": {
+   "image": 0.05
+  },
+  "fal-ai/flux-pro/v1.1/redux": {
+   "image": 0.05
+  },
+  "fal-ai/flux-pro/v1/erase": {
+   "image": 0.03
+  },
+  "fal-ai/flux-pro/v1/fill": {
+   "image": 0.05
+  },
+  "fal-ai/flux-pro/v1/fill-finetuned": {
+   "image": 0.06
+  },
+  "fal-ai/flux-pro/v1/vto": {
+   "image": 0.0425
+  },
+  "fal-ai/flux-pulid": {
+   "image": 0.0333
+  },
+  "fal-ai/flux-vision-upscaler": {
+   "image": 0.1
+  },
+  "fal-ai/flux/dev": {
+   "image": 0.025
+  },
+  "fal-ai/flux/dev/image-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/flux/dev/redux": {
+   "image": 0.025
+  },
+  "fal-ai/flux/krea": {
+   "image": 0.025
+  },
+  "fal-ai/flux/krea/image-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/flux/krea/redux": {
+   "image": 0.025
+  },
+  "fal-ai/flux/schnell": {
+   "image": 0.003
+  },
+  "fal-ai/flux/schnell/redux": {
+   "image": 0.025
+  },
+  "fal-ai/flux/srpo": {
+   "image": 0.025
+  },
+  "fal-ai/flux/srpo/image-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/framepack": {
+   "video_second": 0.0333
+  },
+  "fal-ai/framepack/f1": {
+   "video_second": 0.0333
+  },
+  "fal-ai/framepack/flf2v": {
+   "video_second": 0.0333
+  },
+  "fal-ai/gemini-25-flash-image": {
+   "image": 0.0398
+  },
+  "fal-ai/gemini-25-flash-image/edit": {
+   "image": 0.0398
+  },
+  "fal-ai/gemini-3-pro-image-preview": {
+   "image": 0.15
+  },
+  "fal-ai/gemini-3-pro-image-preview/edit": {
+   "image": 0.15
+  },
+  "fal-ai/gemini-3.1-flash-image-preview": {
+   "image": 0.08
+  },
+  "fal-ai/gemini-3.1-flash-image-preview/edit": {
+   "image": 0.08
+  },
+  "fal-ai/glm-image": {
+   "image": 0.05
+  },
+  "fal-ai/glm-image/image-to-image": {
+   "image": 0.05
+  },
+  "fal-ai/heygen/avatar3/digital-twin": {
+   "video_second": 0.034
+  },
+  "fal-ai/heygen/avatar4/digital-twin": {
+   "video_second": 0.1
+  },
+  "fal-ai/heygen/avatar4/image-to-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/heygen/avatar5/digital-twin": {
+   "video_second": 0.1
+  },
+  "fal-ai/heygen/v2/translate/precision": {
+   "video_second": 0.1
+  },
+  "fal-ai/heygen/v2/translate/speed": {
+   "video_second": 0.05
+  },
+  "fal-ai/heygen/v2/video-agent": {
+   "video_second": 0.034
+  },
+  "fal-ai/heygen/v3/filler-word-removal": {
+   "video_second": 0.01
+  },
+  "fal-ai/heygen/v3/lipsync/precision": {
+   "video_second": 0.1
+  },
+  "fal-ai/heygen/v3/lipsync/speed": {
+   "video_second": 0.05
+  },
+  "fal-ai/heygen/v3/video-agent": {
+   "video_second": 0.034
+  },
+  "fal-ai/hidream-i1-fast": {
+   "image": 0.01
+  },
+  "fal-ai/hidream-i1-full": {
+   "image": 0.05
+  },
+  "fal-ai/hidream-i1-full/image-to-image": {
+   "image": 0.05
+  },
+  "fal-ai/hidream-o1-image": {
+   "image": 0.01
+  },
+  "fal-ai/hidream-o1-image/dev": {
+   "image": 0.005
+  },
+  "fal-ai/hidream-o1-image/dev/edit": {
+   "image": 0.005
+  },
+  "fal-ai/hidream-o1-image/edit": {
+   "image": 0.01
+  },
+  "fal-ai/hunyuan-image/v2.1/text-to-image": {
+   "image": 0.1
+  },
+  "fal-ai/hunyuan-image/v3/instruct/edit": {
+   "image": 0.09
+  },
+  "fal-ai/hunyuan-image/v3/instruct/text-to-image": {
+   "image": 0.09
+  },
+  "fal-ai/hunyuan-image/v3/text-to-image": {
+   "image": 0.1
+  },
+  "fal-ai/hunyuan-video": {
+   "video": 0.4
+  },
+  "fal-ai/hunyuan-video-image-to-video": {
+   "video": 0.4
+  },
+  "fal-ai/hunyuan-video-v1.5/image-to-video": {
+   "video_second": 0.075
+  },
+  "fal-ai/hunyuan-video-v1.5/text-to-video": {
+   "video_second": 0.075
+  },
+  "fal-ai/hunyuan_world": {
+   "image": 0.15
+  },
+  "fal-ai/iclight-v2": {
+   "image": 0.1
+  },
+  "fal-ai/id-v2v": {
+   "video_second": 0.2
+  },
+  "fal-ai/id-v2v/relight": {
+   "video_second": 0.2
+  },
+  "fal-ai/ideogram/character": {
+   "image": 0.15
+  },
+  "fal-ai/ideogram/character/edit": {
+   "image": 0.15
+  },
+  "fal-ai/ideogram/character/remix": {
+   "image": 0.15
+  },
+  "fal-ai/ideogram/object-removal": {
+   "image": 0.03
+  },
+  "fal-ai/ideogram/remove-background": {
+   "image": 0.01
+  },
+  "fal-ai/ideogram/upscale": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v2": {
+   "image": 0.08
+  },
+  "fal-ai/ideogram/v2/edit": {
+   "image": 0.08
+  },
+  "fal-ai/ideogram/v2/remix": {
+   "image": 0.08
+  },
+  "fal-ai/ideogram/v2/turbo": {
+   "image": 0.05
+  },
+  "fal-ai/ideogram/v2/turbo/edit": {
+   "image": 0.05
+  },
+  "fal-ai/ideogram/v2/turbo/remix": {
+   "image": 0.05
+  },
+  "fal-ai/ideogram/v2a": {
+   "image": 0.04
+  },
+  "fal-ai/ideogram/v2a/remix": {
+   "image": 0.04
+  },
+  "fal-ai/ideogram/v2a/turbo": {
+   "image": 0.025
+  },
+  "fal-ai/ideogram/v2a/turbo/remix": {
+   "image": 0.025
+  },
+  "fal-ai/ideogram/v3": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v3/edit": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v3/generate-transparent": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v3/layerize-text": {
+   "image": 0.09
+  },
+  "fal-ai/ideogram/v3/reframe": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v3/remix": {
+   "image": 0.06
+  },
+  "fal-ai/ideogram/v3/replace-background": {
+   "image": 0.06
+  },
+  "fal-ai/image-apps-v2/age-modify": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/city-teleport": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/expression-change": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/hair-change": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/headshot-photo": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/makeup-application": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/object-removal": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/outpaint": {
+   "image": 0.035
+  },
+  "fal-ai/image-apps-v2/perspective": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/photo-restoration": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/photography-effects": {
+   "image": 0.4
+  },
+  "fal-ai/image-apps-v2/portrait-enhance": {
+   "image": 0.4
+  },
+  "fal-ai/image-apps-v2/product-holding": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/product-photography": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/relighting": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/style-transfer": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/texture-transform": {
+   "image": 0.04
+  },
+  "fal-ai/image-apps-v2/virtual-try-on": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/age-progression": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/baby-version": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/background-change": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/broccoli-haircut": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/cartoonify": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/color-correction": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/expression-change": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/face-enhancement": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/hair-change": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/object-removal": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/photo-restoration": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/plushie-style": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/professional-photo": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/realism": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/reframe": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/retouch": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/scene-composition": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/style-transfer": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/text-removal": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/time-of-day": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/weather-effect": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/wojak-style": {
+   "image": 0.04
+  },
+  "fal-ai/image-editing/youtube-thumbnails": {
+   "image": 0.04
+  },
+  "fal-ai/image2svg": {
+   "image": 0.005
+  },
+  "fal-ai/imagen4/preview": {
+   "image": 0.0398
+  },
+  "fal-ai/imagen4/preview/fast": {
+   "image": 0.02
+  },
+  "fal-ai/imagen4/preview/ultra": {
+   "image": 0.06
+  },
+  "fal-ai/infinity-star/text-to-video": {
+   "video": 0.07
+  },
+  "fal-ai/instant-character": {
+   "image": 0.1
+  },
+  "fal-ai/kling-image/o1": {
+   "image": 0.028
+  },
+  "fal-ai/kling-image/o3/image-to-image": {
+   "image": 0.028
+  },
+  "fal-ai/kling-image/o3/text-to-image": {
+   "image": 0.028
+  },
+  "fal-ai/kling-image/v3/image-to-image": {
+   "image": 0.028
+  },
+  "fal-ai/kling-image/v3/text-to-image": {
+   "image": 0.028
+  },
+  "fal-ai/kling-video/ai-avatar/v2/pro": {
+   "video_second": 0.115
+  },
+  "fal-ai/kling-video/ai-avatar/v2/standard": {
+   "video_second": 0.0562
+  },
+  "fal-ai/kling-video/o1/image-to-video": {
+   "video_second": 0.112
+  },
+  "fal-ai/kling-video/o1/reference-to-video": {
+   "video_second": 0.112
+  },
+  "fal-ai/kling-video/o1/standard/image-to-video": {
+   "video_second": 0.084
+  },
+  "fal-ai/kling-video/o1/standard/reference-to-video": {
+   "video_second": 0.084
+  },
+  "fal-ai/kling-video/o1/standard/video-to-video/edit": {
+   "video_second": 0.126
+  },
+  "fal-ai/kling-video/o1/standard/video-to-video/reference": {
+   "video_second": 0.126
+  },
+  "fal-ai/kling-video/o1/video-to-video/edit": {
+   "video_second": 0.168
+  },
+  "fal-ai/kling-video/o1/video-to-video/reference": {
+   "video_second": 0.168
+  },
+  "fal-ai/kling-video/o3/4k/image-to-video": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/o3/4k/reference-to-video": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/o3/4k/text-to-video": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/o3/4k/video-to-video/edit": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/o3/4k/video-to-video/reference": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/o3/pro/video-to-video/edit": {
+   "video_second": 0.168
+  },
+  "fal-ai/kling-video/o3/pro/video-to-video/reference": {
+   "video_second": 0.168
+  },
+  "fal-ai/kling-video/o3/standard/video-to-video/edit": {
+   "video_second": 0.126
+  },
+  "fal-ai/kling-video/o3/standard/video-to-video/reference": {
+   "video_second": 0.126
+  },
+  "fal-ai/kling-video/v1.5/pro/effects": {
+   "video_second": 0.1
+  },
+  "fal-ai/kling-video/v1.6/pro/effects": {
+   "video_second": 0.098
+  },
+  "fal-ai/kling-video/v1.6/standard/effects": {
+   "video_second": 0.056
+  },
+  "fal-ai/kling-video/v1/pro/ai-avatar": {
+   "video_second": 0.115
+  },
+  "fal-ai/kling-video/v1/standard/ai-avatar": {
+   "video_second": 0.0562
+  },
+  "fal-ai/kling-video/v1/standard/effects": {
+   "video_second": 0.045
+  },
+  "fal-ai/kling-video/v2.5-turbo/pro/image-to-video": {
+   "video_second": 0.07
+  },
+  "fal-ai/kling-video/v2.5-turbo/pro/text-to-video": {
+   "video_second": 0.07
+  },
+  "fal-ai/kling-video/v2.5-turbo/standard/image-to-video": {
+   "video_second": 0.042
+  },
+  "fal-ai/kling-video/v2.6/pro/image-to-video": {
+   "video_second": 0.14
+  },
+  "fal-ai/kling-video/v2.6/pro/motion-control": {
+   "video_second": 0.112
+  },
+  "fal-ai/kling-video/v2.6/standard/motion-control": {
+   "video_second": 0.07
+  },
+  "fal-ai/kling-video/v3/4k/image-to-video": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/v3/4k/text-to-video": {
+   "video_second": 0.42
+  },
+  "fal-ai/kling-video/v3/pro/motion-control": {
+   "video_second": 0.168
+  },
+  "fal-ai/kling-video/v3/standard/motion-control": {
+   "video_second": 0.126
+  },
+  "fal-ai/kling-video/v3/turbo/pro/image-to-video": {
+   "video_second": 0.14
+  },
+  "fal-ai/kling-video/v3/turbo/pro/text-to-video": {
+   "video_second": 0.14
+  },
+  "fal-ai/kling-video/v3/turbo/standard/image-to-video": {
+   "video_second": 0.112
+  },
+  "fal-ai/kling-video/v3/turbo/standard/text-to-video": {
+   "video_second": 0.112
+  },
+  "fal-ai/krea-2/turbo": {
+   "image": 0.008
+  },
+  "fal-ai/krea-2/turbo/lora": {
+   "image": 0.01
+  },
+  "fal-ai/krea-2/turbo/style": {
+   "image": 0.01
+  },
+  "fal-ai/krea-wan-14b/text-to-video": {
+   "video_second": 0.025
+  },
+  "fal-ai/krea-wan-14b/video-to-video": {
+   "video_second": 0.025
+  },
+  "fal-ai/latentsync": {
+   "video_second": 0.005
+  },
+  "fal-ai/leffa/pose-transfer": {
+   "image": 0.1
+  },
+  "fal-ai/leffa/virtual-tryon": {
+   "image": 0.1
+  },
+  "fal-ai/lightx/recamera": {
+   "video_second": 0.1
+  },
+  "fal-ai/lightx/relight": {
+   "video_second": 0.1
+  },
+  "fal-ai/longcat-image": {
+   "image": 0.13
+  },
+  "fal-ai/longcat-image/edit": {
+   "image": 0.15
+  },
+  "fal-ai/longcat-video/distilled/image-to-video/480p": {
+   "video_second": 0.005
+  },
+  "fal-ai/longcat-video/distilled/image-to-video/720p": {
+   "video_second": 0.01
+  },
+  "fal-ai/longcat-video/distilled/text-to-video/480p": {
+   "video_second": 0.005
+  },
+  "fal-ai/longcat-video/distilled/text-to-video/720p": {
+   "video_second": 0.01
+  },
+  "fal-ai/longcat-video/image-to-video/480p": {
+   "video_second": 0.025
+  },
+  "fal-ai/longcat-video/image-to-video/720p": {
+   "video_second": 0.04
+  },
+  "fal-ai/longcat-video/text-to-video/480p": {
+   "video_second": 0.025
+  },
+  "fal-ai/longcat-video/text-to-video/720p": {
+   "video_second": 0.04
+  },
+  "fal-ai/ltx-2.3/audio-to-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/ltx-2.3/extend-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/ltx-2.3/image-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/ltx-2.3/image-to-video/fast": {
+   "video_second": 0.06
+  },
+  "fal-ai/ltx-2.3/reframe": {
+   "video_second": 0.2
+  },
+  "fal-ai/ltx-2.3/retake-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/ltx-2.3/text-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/ltx-2.3/text-to-video/fast": {
+   "video_second": 0.06
+  },
+  "fal-ai/ltx-video": {
+   "video": 0.02
+  },
+  "fal-ai/ltx-video-13b-distilled": {
+   "video": 0.04
+  },
+  "fal-ai/ltx-video-13b-distilled/extend": {
+   "video": 0.04
+  },
+  "fal-ai/ltx-video-13b-distilled/multiconditioning": {
+   "video": 0.04
+  },
+  "fal-ai/ltx-video/image-to-video": {
+   "video": 0.02
+  },
+  "fal-ai/ltxv-13b-098-distilled": {
+   "video_second": 0.02
+  },
+  "fal-ai/ltxv-13b-098-distilled/extend": {
+   "video_second": 0.02
+  },
+  "fal-ai/ltxv-13b-098-distilled/image-to-video": {
+   "video_second": 0.02
+  },
+  "fal-ai/ltxv-13b-098-distilled/multiconditioning": {
+   "video_second": 0.02
+  },
+  "fal-ai/lumina-image/v2": {
+   "image": 0.075
+  },
+  "fal-ai/marigold-v2": {
+   "image": 0.03
+  },
+  "fal-ai/minimax/hailuo-02-fast/image-to-video": {
+   "video_second": 0.017
+  },
+  "fal-ai/minimax/hailuo-02/pro/image-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/minimax/hailuo-02/pro/text-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/minimax/hailuo-02/standard/image-to-video": {
+   "video_second": 0.045
+  },
+  "fal-ai/minimax/hailuo-02/standard/text-to-video": {
+   "video_second": 0.045
+  },
+  "fal-ai/minimax/hailuo-2.3-fast/pro/image-to-video": {
+   "video": 0.33
+  },
+  "fal-ai/minimax/image-01": {
+   "image": 0.01
+  },
+  "fal-ai/minimax/image-01/subject-reference": {
+   "image": 0.01
+  },
+  "fal-ai/minimax/video-01": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01-director": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01-director/image-to-video": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01-live": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01-live/image-to-video": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01-subject-reference": {
+   "video": 0.5
+  },
+  "fal-ai/minimax/video-01/image-to-video": {
+   "video": 0.5
+  },
+  "fal-ai/mmaudio-v2": {
+   "video_second": 0.001
+  },
+  "fal-ai/moondream3-preview/query": {
+   "input_token": 4e-07,
+   "output_token": 3.5e-06
+  },
+  "fal-ai/moss-image": {
+   "image": 0.05
+  },
+  "fal-ai/nafnet/deblur": {
+   "image": 0.0225
+  },
+  "fal-ai/nafnet/denoise": {
+   "image": 0.0225
+  },
+  "fal-ai/nano-banana": {
+   "image": 0.0398
+  },
+  "fal-ai/nano-banana-2": {
+   "image": 0.08
+  },
+  "fal-ai/nano-banana-2/edit": {
+   "image": 0.08
+  },
+  "fal-ai/nano-banana-pro": {
+   "image": 0.15
+  },
+  "fal-ai/nano-banana-pro/edit": {
+   "image": 0.15
+  },
+  "fal-ai/nano-banana/edit": {
+   "image": 0.0398
+  },
+  "fal-ai/nucleus-image": {
+   "image": 0.01
+  },
+  "fal-ai/object-removal": {
+   "image": 0.024
+  },
+  "fal-ai/object-removal/bbox": {
+   "image": 0.024
+  },
+  "fal-ai/object-removal/mask": {
+   "image": 0.024
+  },
+  "fal-ai/omnigen-v2": {
+   "image": 0.15
+  },
+  "fal-ai/one-to-all-animation/1.3b": {
+   "video_second": 0.03
+  },
+  "fal-ai/one-to-all-animation/14b": {
+   "video_second": 0.06
+  },
+  "fal-ai/ovi": {
+   "video": 0.2
+  },
+  "fal-ai/ovi/image-to-video": {
+   "video": 0.2
+  },
+  "fal-ai/patina": {
+   "image": 0.01
+  },
+  "fal-ai/patina/material": {
+   "image": 0.08
+  },
+  "fal-ai/patina/material/extract": {
+   "image": 0.17
+  },
+  "fal-ai/phota/enhance": {
+   "image": 0.13
+  },
+  "fal-ai/pixverse/lipsync": {
+   "video_second": 0.04
+  },
+  "fal-ai/post-processing/blur": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/chromatic-aberration": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/color-correction": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/color-tint": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/desaturate": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/dissolve": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/dodge-burn": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/grain": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/parabolize": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/sharpen": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/solarize": {
+   "image": 0.001
+  },
+  "fal-ai/post-processing/vignette": {
+   "image": 0.001
+  },
+  "fal-ai/qwen-image": {
+   "image": 0.02
+  },
+  "fal-ai/qwen-image-2512": {
+   "image": 0.02
+  },
+  "fal-ai/qwen-image-2512/lora": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509": {
+   "image": 0.03
+  },
+  "fal-ai/qwen-image-edit-2509-lora": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/add-background": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/face-to-full-portrait": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/group-photo": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/integrate-product": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/lighting-restoration": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/multiple-angles": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/next-scene": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/remove-element": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/remove-lighting": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2509-lora-gallery/shirt-design": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2511": {
+   "image": 0.03
+  },
+  "fal-ai/qwen-image-edit-2511-multiple-angles": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-2511/lora": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-lora": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus": {
+   "image": 0.03
+  },
+  "fal-ai/qwen-image-edit-plus-lora": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/add-background": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/face-to-full-portrait": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/group-photo": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/integrate-product": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/lighting-restoration": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/multiple-angles": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/next-scene": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/remove-element": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/remove-lighting": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit-plus-lora-gallery/shirt-design": {
+   "image": 0.035
+  },
+  "fal-ai/qwen-image-edit/image-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/qwen-image-edit/inpaint": {
+   "image": 0.03
+  },
+  "fal-ai/qwen-image-layered": {
+   "image": 0.05
+  },
+  "fal-ai/qwen-image-layered/lora": {
+   "image": 0.06
+  },
+  "fal-ai/qwen-image/image-to-image": {
+   "image": 0.02
+  },
+  "fal-ai/recraft-20b": {
+   "image": 0.0219
+  },
+  "fal-ai/recraft/upscale/creative": {
+   "image": 0.25
+  },
+  "fal-ai/recraft/upscale/crisp": {
+   "image": 0.004
+  },
+  "fal-ai/recraft/v3/image-to-image": {
+   "image": 0.04
+  },
+  "fal-ai/recraft/v3/text-to-image": {
+   "image": 0.0398
+  },
+  "fal-ai/recraft/v4.1/pro/text-to-image": {
+   "image": 0.21
+  },
+  "fal-ai/recraft/v4.1/pro/text-to-vector": {
+   "image": 0.3
+  },
+  "fal-ai/recraft/v4.1/text-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/recraft/v4.1/text-to-vector": {
+   "image": 0.08
+  },
+  "fal-ai/recraft/v4.1/utility/pro/text-to-image": {
+   "image": 0.21
+  },
+  "fal-ai/recraft/v4.1/utility/text-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/recraft/v4/pro/text-to-image": {
+   "image": 0.25
+  },
+  "fal-ai/recraft/v4/pro/text-to-vector": {
+   "image": 0.3
+  },
+  "fal-ai/recraft/v4/text-to-image": {
+   "image": 0.04
+  },
+  "fal-ai/recraft/v4/text-to-vector": {
+   "image": 0.08
+  },
+  "fal-ai/recraft/vectorize": {
+   "image": 0.01
+  },
+  "fal-ai/sana": {
+   "image": 0.001
+  },
+  "fal-ai/sana/sprint": {
+   "image": 0.0025
+  },
+  "fal-ai/sana/v1.5/1.6b": {
+   "image": 0.0075
+  },
+  "fal-ai/sana/v1.5/4.8b": {
+   "image": 0.01
+  },
+  "fal-ai/scail-2": {
+   "video_second": 0.2
+  },
+  "fal-ai/seedvr/upscale/image": {
+   "image": 0.001
+  },
+  "fal-ai/seedvr/upscale/image/seamless": {
+   "image": 0.0025
+  },
+  "fal-ai/smart-resize": {
+   "image": 0.2
+  },
+  "fal-ai/stable-diffusion-v3-medium": {
+   "image": 0.035
+  },
+  "fal-ai/stable-diffusion-v3-medium/image-to-image": {
+   "image": 0.035
+  },
+  "fal-ai/stable-diffusion-v35-large": {
+   "image": 0.065
+  },
+  "fal-ai/stable-diffusion-v35-medium": {
+   "image": 0.02
+  },
+  "fal-ai/stepx-edit2": {
+   "image": 0.2
+  },
+  "fal-ai/telestyle-v2": {
+   "image": 0.035
+  },
+  "fal-ai/trellis": {
+   "image": 0.02
+  },
+  "fal-ai/trellis-2": {
+   "image": 0.3
+  },
+  "fal-ai/uso": {
+   "image": 0.1
+  },
+  "fal-ai/veo3": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3.1": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3.1/extend-video": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3.1/fast": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3.1/fast/extend-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3.1/fast/first-last-frame-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3.1/fast/image-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3.1/fast/reference-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3.1/first-last-frame-to-video": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3.1/image-to-video": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3.1/lite": {
+   "video_second": 0.05
+  },
+  "fal-ai/veo3.1/lite/first-last-frame-to-video": {
+   "video_second": 0.05
+  },
+  "fal-ai/veo3.1/lite/image-to-video": {
+   "video_second": 0.05
+  },
+  "fal-ai/veo3.1/reference-to-video": {
+   "video_second": 0.4
+  },
+  "fal-ai/veo3/fast": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3/fast/image-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/veo3/image-to-video": {
+   "video_second": 0.4
+  },
+  "fal-ai/vidu/image-to-video": {
+   "video_second": 0.05
+  },
+  "fal-ai/vidu/q2/reference-to-image": {
+   "image": 0.1
+  },
+  "fal-ai/vidu/q2/text-to-image": {
+   "image": 0.1
+  },
+  "fal-ai/vidu/q4/image-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/vidu/q4/reference-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/vidu/reference-to-image": {
+   "image": 0.1
+  },
+  "fal-ai/vidu/reference-to-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/vidu/start-end-to-video": {
+   "video_second": 0.05
+  },
+  "fal-ai/vidu/template-to-video": {
+   "video_second": 0.05
+  },
+  "fal-ai/wan-22-vace-fun-a14b/depth": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan-22-vace-fun-a14b/inpainting": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan-22-vace-fun-a14b/outpainting": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan-22-vace-fun-a14b/reframe": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan-25-preview/image-to-image": {
+   "image": 0.05
+  },
+  "fal-ai/wan-25-preview/image-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/wan-25-preview/text-to-image": {
+   "image": 0.05
+  },
+  "fal-ai/wan-25-preview/text-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/wan-i2v-lora": {
+   "video": 0.75
+  },
+  "fal-ai/wan-pro/image-to-video": {
+   "video": 0.8
+  },
+  "fal-ai/wan-t2v-lora": {
+   "video": 0.75
+  },
+  "fal-ai/wan-vace-14b": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-14b/depth": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-14b/inpainting": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-14b/outpainting": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-14b/pose": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-14b/reframe": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan-vace-apps/long-reframe": {
+   "video_second": 0.04
+  },
+  "fal-ai/wan-vace-apps/video-edit": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan/v2.2-14b/animate/move": {
+   "video_second": 0.04
+  },
+  "fal-ai/wan/v2.2-14b/animate/replace": {
+   "video_second": 0.04
+  },
+  "fal-ai/wan/v2.2-14b/speech-to-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan/v2.2-5b/image-to-video": {
+   "video": 0.15
+  },
+  "fal-ai/wan/v2.2-5b/text-to-image": {
+   "image": 0.016
+  },
+  "fal-ai/wan/v2.2-5b/text-to-video": {
+   "video": 0.15
+  },
+  "fal-ai/wan/v2.2-a14b/image-to-image": {
+   "image": 0.05
+  },
+  "fal-ai/wan/v2.2-a14b/image-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan/v2.2-a14b/image-to-video/lora": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan/v2.2-a14b/text-to-image": {
+   "image": 0.025
+  },
+  "fal-ai/wan/v2.2-a14b/text-to-image/lora": {
+   "image": 0.05
+  },
+  "fal-ai/wan/v2.2-a14b/text-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan/v2.2-a14b/text-to-video/lora": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan/v2.2-a14b/video-to-video": {
+   "video_second": 0.08
+  },
+  "fal-ai/wan/v2.7/edit": {
+   "image": 0.03
+  },
+  "fal-ai/wan/v2.7/edit-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/wan/v2.7/image-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/wan/v2.7/pro/edit": {
+   "image": 0.075
+  },
+  "fal-ai/wan/v2.7/pro/text-to-image": {
+   "image": 0.075
+  },
+  "fal-ai/wan/v2.7/reference-to-video": {
+   "video_second": 0.1
+  },
+  "fal-ai/wan/v2.7/text-to-image": {
+   "image": 0.03
+  },
+  "fal-ai/wan/v2.7/text-to-video": {
+   "video_second": 0.15
+  },
+  "fal-ai/z-image/base": {
+   "image": 0.01
+  },
+  "fal-ai/z-image/base/lora": {
+   "image": 0.012
+  },
+  "fal-ai/z-image/turbo": {
+   "image": 0.005
+  },
+  "fal-ai/z-image/turbo/controlnet": {
+   "image": 0.0065
+  },
+  "fal-ai/z-image/turbo/controlnet/lora": {
+   "image": 0.01
+  },
+  "fal-ai/z-image/turbo/image-to-image": {
+   "image": 0.005
+  },
+  "fal-ai/z-image/turbo/image-to-image/lora": {
+   "image": 0.0085
+  },
+  "fal-ai/z-image/turbo/inpaint": {
+   "image": 0.01
+  },
+  "fal-ai/z-image/turbo/inpaint/lora": {
+   "image": 0.0115
+  },
+  "fal-ai/z-image/turbo/lora": {
+   "image": 0.0085
+  },
+  "fal-ai/z-image/turbo/tiling": {
+   "image": 0.02
+  },
+  "fal-ai/z-image/turbo/tiling/lora": {
+   "image": 0.025
+  },
+  "google/gemini-omni-flash/v1.1/edit": {
+   "video_second": 0.1
+  },
+  "google/gemini-omni-flash/v1.1/image-to-video": {
+   "video_second": 0.1
+  },
+  "google/gemini-omni-flash/v1.1/reference-to-video": {
+   "video_second": 0.1
+  },
+  "google/gemini-omni-flash/v1.1/text-to-video": {
+   "video_second": 0.1
+  },
+  "google/gemini-omni-flash/v1.2/edit": {
+   "video_second": 0.0819
+  },
+  "google/gemini-omni-flash/v1.2/extend": {
+   "video_second": 0.0819
+  },
+  "google/gemini-omni-flash/v1.2/image-to-video": {
+   "video_second": 0.0819
+  },
+  "google/gemini-omni-flash/v1.2/reference-to-video": {
+   "video_second": 0.0819
+  },
+  "google/gemini-omni-flash/v1.2/text-to-video": {
+   "video_second": 0.0819
+  },
+  "google/gemini-omni-flash/v1.2/upscale": {
+   "video_second": 0.0819
+  },
+  "google/nano-banana-2.1": {
+   "image": 0.04
+  },
+  "google/nano-banana-2.1/edit": {
+   "image": 0.044
+  },
+  "google/virtual-try-on": {
+   "image": 0.075
+  },
+  "gpt-image-2": {
+   "image": 0.053
+  },
+  "heygen/avatar-6/identity-to-video": {
+   "video_second": 0.1
+  },
+  "heygen/avatar-6/image-to-video": {
+   "video_second": 0.1
+  },
+  "heygen/avatar-6/ref-video-to-video": {
+   "video_second": 0.1
+  },
+  "heygen/avatar-6/turbo/identity-to-video": {
+   "video_second": 0.05
+  },
+  "heygen/avatar-6/turbo/image-to-video": {
+   "video_second": 0.05
+  },
+  "heygen/avatar-6/turbo/ref-video-to-video": {
+   "video_second": 0.05
+  },
+  "heygen/heygen-video/image-to-video": {
+   "video_second": 0.035
+  },
+  "heygen/heygen-video/reference-to-video": {
+   "video_second": 0.05
+  },
+  "heygen/heygen-video/text-to-video": {
+   "video_second": 0.035
+  },
+  "ideogram/v4.5": {
+   "image": 0.06
+  },
+  "ideogram/v4.5/edit": {
+   "image": 0.06
+  },
+  "ideogram/v4.6": {
+   "image": 0.06
+  },
+  "ideogram/v4.6/edit": {
+   "image": 0.06
+  },
+  "ideogram/v4/instant": {
+   "image": 0.0075
+  },
+  "ideogram/v4/tiling": {
+   "image": 0.06
+  },
+  "ideogram/v4/tiling/lora": {
+   "image": 0.0675
+  },
+  "kling/v4.5-preview/image-to-video": {
+   "video_second": 0.246
+  },
+  "kling/v4.5-preview/text-to-video": {
+   "video_second": 0.246
+  },
+  "kling/v4/flash/image-to-video": {
+   "video_second": 0.094
+  },
+  "kling/v4/flash/reference-to-video": {
+   "video_second": 0.094
+  },
+  "kling/v4/flash/text-to-video": {
+   "video_second": 0.094
+  },
+  "kling/v4/flash/video-to-video": {
+   "video_second": 0.063
+  },
+  "kling/v4/image-to-image": {
+   "image": 0.066
+  },
+  "kling/v4/image-to-video": {
+   "video_second": 0.235
+  },
+  "kling/v4/long-image": {
+   "image": 0.549
+  },
+  "kling/v4/reference-to-video": {
+   "video_second": 0.235
+  },
+  "kling/v4/text-to-image": {
+   "image": 0.063
+  },
+  "kling/v4/text-to-video": {
+   "video_second": 0.235
+  },
+  "kling/v4/video-to-video/edit": {
+   "video_second": 0.141
+  },
+  "krea/v3/edit": {
+   "image": 0.08
+  },
+  "krea/v3/edit/lora": {
+   "image": 0.26
+  },
+  "krea/v3/text-to-image": {
+   "image": 0.06
+  },
+  "krea/v3/text-to-image/lora": {
+   "image": 0.12
+  },
+  "lightricks/ltx-2.5/image-to-video/fast": {
+   "video_second": 0.13
+  },
+  "lightricks/ltx-2.5/image-to-video/pro": {
+   "video_second": 0.17
+  },
+  "lightricks/ltx-2.5/text-to-video/fast": {
+   "video_second": 0.13
+  },
+  "lightricks/ltx-2.5/text-to-video/pro": {
+   "video_second": 0.17
+  },
+  "luma/agent/ray/v3.2/image-to-video": {
+   "video_second": 0.03
+  },
+  "luma/agent/ray/v3.2/reframe": {
+   "video_second": 0.06
+  },
+  "luma/agent/ray/v3.2/text-to-video": {
+   "video_second": 0.1
+  },
+  "luma/agent/ray/v3.2/video-to-video": {
+   "video_second": 0.144
+  },
+  "luma/agent/uni-1/v1/edit": {
+   "image": 0.045
+  },
+  "luma/agent/uni-1/v1/max": {
+   "image": 0.102
+  },
+  "luma/agent/uni-1/v1/max/edit": {
+   "image": 0.105
+  },
+  "luma/agent/uni-1/v1/text-to-image": {
+   "image": 0.042
+  },
+  "meta/muse-image-2": {
+   "image": 0.01
+  },
+  "meta/muse-image-2/edit": {
+   "image": 0.01
+  },
+  "meta/muse-image/edit": {
+   "image": 0.01
+  },
+  "meta/muse-image/text-to-image": {
+   "image": 0.01
+  },
+  "meta/muse-video-2/image-to-video": {
+   "video_second": 0.04
+  },
+  "meta/muse-video-2/reference-to-video": {
+   "video_second": 0.04
+  },
+  "meta/muse-video-2/text-to-video": {
+   "video_second": 0.04
+  },
+  "microsoft/mai-image-2.7/edit": {
+   "image": 0.0437
+  },
+  "microsoft/mai-image-2.7/flash/edit": {
+   "image": 0.0131
+  },
+  "microsoft/mai-image-2.7/flash/text-to-image": {
+   "image": 0.0103
+  },
+  "microsoft/mai-image-2.7/text-to-image": {
+   "image": 0.0349
+  },
+  "minimax/h3-max-turbo/extend-video": {
+   "video_second": 0.04
+  },
+  "minimax/h3-max-turbo/image-to-video": {
+   "video_second": 0.04
+  },
+  "minimax/h3-max-turbo/reference-to-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max-turbo/text-to-video": {
+   "video_second": 0.04
+  },
+  "minimax/h3-max/camera-controls": {
+   "video_second": 0.05
+  },
+  "minimax/h3-max/extend-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/image-to-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/insert-video": {
+   "video_second": 0.06
+  },
+  "minimax/h3-max/lip-sync/image-to-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/reference-to-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/reframe-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/relight": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/styles/16bit-pixel": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/styles/hand-drawn": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/styles/low-poly": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/styles/retro-toon-70s": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/styles/vhs": {
+   "video_second": 0.08
+  },
+  "minimax/h3-max/text-to-video": {
+   "video_second": 0.08
+  },
+  "minimax/h3/image-to-video": {
+   "video_second": 0.13
+  },
+  "minimax/h3/image-to-video/lora": {
+   "video_second": 0.1625
+  },
+  "minimax/h3/reference-to-video": {
+   "video_second": 0.13
+  },
+  "minimax/h3/reference-to-video/lora": {
+   "video_second": 0.1625
+  },
+  "minimax/h3/text-to-video": {
+   "video_second": 0.13
+  },
+  "minimax/h3/text-to-video/lora": {
+   "video_second": 0.1625
+  },
+  "mirelo-ai/sfx2.0/video-to-video": {
+   "video_second": 0.015
+  },
+  "mirelo-ai/sfx2.1/video-to-video": {
+   "video_second": 0.02
+  },
+  "mirelo-ai/sfx2.1/video-to-video/mono": {
+   "video_second": 0.015
+  },
+  "moonvalley/marey/motion-transfer": {
+   "video": 2
+  },
+  "moonvalley/marey/pose-transfer": {
+   "video": 2
+  },
+  "mureka/api/generate/lyrics-video": {
+   "video": 0.1
+  },
+  "nvidia/cosmos-3-super/image-to-video": {
+   "video_second": 0.05
+  },
+  "nvidia/cosmos-3-super/text-to-image": {
+   "image": 0.04
+  },
+  "openai/gpt-image-2": {
+   "image": 0.053
+  },
+  "openai/gpt-image-2.5/flare/edit": {
+   "image": 0.01317
+  },
+  "openai/gpt-image-2.5/flare/text-to-image": {
+   "image": 0.01317
+  },
+  "openai/gpt-image-2.5/sunburst/edit": {
+   "image": 0.01317
+  },
+  "openai/gpt-image-2.5/sunburst/text-to-image": {
+   "image": 0.01317
+  },
+  "openai/gpt-image-2/edit": {
+   "image": 0.061
+  },
+  "pixelcut/background-removal": {
+   "image": 0.016
+  },
+  "pixelcut/expand": {
+   "image": 0.02
+  },
+  "pixelcut/looping-video": {
+   "video_second": 0.32
+  },
+  "pixelcut/product-photo": {
+   "image": 0.024
+  },
+  "pixverse/music-video/vibemv": {
+   "video_second": 0.06
+  },
+  "pixverse/v6/max/image-to-video": {
+   "video_second": 0.099
+  },
+  "pixverse/v6/max/text-to-video": {
+   "video_second": 0.099
+  },
+  "pixverse/v7/image-to-video": {
+   "video_second": 0.07104
+  },
+  "pixverse/v7/text-to-video": {
+   "video_second": 0.07104
+  },
+  "recraft/remove-background": {
+   "image": 0.01
+  },
+  "recraft/v4.1/flash/text-to-image": {
+   "image": 0.007
+  },
+  "recraft/v4/style/pro/text-to-image": {
+   "image": 0.1
+  },
+  "recraft/v4/style/pro/text-to-vector": {
+   "image": 0.12
+  },
+  "recraft/v4/style/text-to-image": {
+   "image": 0.035
+  },
+  "recraft/v4/style/text-to-vector": {
+   "image": 0.05
+  },
+  "recraft/vectorize/pro": {
+   "image": 0.04
+  },
+  "rundiffusion-fal/juggernaut-flux/base": {
+   "image": 0.035
+  },
+  "rundiffusion-fal/juggernaut-flux/base/image-to-image": {
+   "image": 0.035
+  },
+  "rundiffusion-fal/juggernaut-flux/lightning": {
+   "image": 0.006
+  },
+  "rundiffusion-fal/juggernaut-flux/pro": {
+   "image": 0.055
+  },
+  "rundiffusion-fal/juggernaut-flux/pro/image-to-image": {
+   "image": 0.055
+  },
+  "rundiffusion-fal/rundiffusion-photo-flux": {
+   "image": 0.045
+  },
+  "sand-ai/magi-2/image-to-video": {
+   "video_second": 0.1
+  },
+  "sand-ai/magi-2/reference-to-video": {
+   "video_second": 0.1
+  },
+  "sand-ai/magi-2/text-to-video": {
+   "video_second": 0.1
+  },
+  "smoretalk-ai/rembg-enhance": {
+   "image": 0.006
+  },
+  "sonilo/v1.1/video-to-video-music": {
+   "video_second": 0.009
+  },
+  "sonilo/v1.1/video-to-video-sound-effects": {
+   "video_second": 0.009
+  },
+  "speridlabs/iris-z": {
+   "image": 0.01
+  },
+  "speridlabs/iris-z/depth-to-image": {
+   "image": 0.14
+  },
+  "speridlabs/iris-z/small": {
+   "image": 0.01
+  },
+  "speridlabs/iris-z/small/depth-to-image": {
+   "image": 0.05
+  },
+  "speridlabs/iris-z/small/text-to-image": {
+   "image": 0.03
+  },
+  "speridlabs/iris-z/small/text-to-rgbd": {
+   "image": 0.05
+  },
+  "speridlabs/iris-z/text-to-image": {
+   "image": 0.1
+  },
+  "speridlabs/iris-z/text-to-rgbd": {
+   "image": 0.14
+  },
+  "speridlabs/iris360-dev": {
+   "image": 0.15
+  },
+  "speridlabs/iris360-dev/fast": {
+   "image": 0.05
+  },
+  "speridlabs/iris360-pro": {
+   "image": 0.324
+  },
+  "tbc/mischief-1/image-to-video": {
+   "video_second": 0.01
+  },
+  "tbc/mischief/mischief-1/image-to-video": {
+   "video_second": 0.01
+  },
+  "tbc/mischief/mischief-2/image-to-video": {
+   "video_second": 0.02
+  },
+  "vast/eden-live-14b-video": {
+   "video_second": 0.01
+  },
+  "vast/eden-live-5b-video": {
+   "video_second": 0.0035
+  },
+  "veed/fabric-1.0": {
+   "video_second": 0.15
+  },
+  "veed/fabric-1.0/fast": {
+   "video_second": 0.2
+  },
+  "veed/fabric-1.0/text": {
+   "video_second": 0.15
+  },
+  "wan/v2.6/image-to-image": {
+   "image": 0.03
+  },
+  "wan/v2.6/image-to-video": {
+   "video_second": 0.15
+  },
+  "wan/v2.6/image-to-video/flash": {
+   "video_second": 0.075
+  },
+  "wan/v2.6/reference-to-video": {
+   "video_second": 0.15
+  },
+  "wan/v2.6/reference-to-video/flash": {
+   "video_second": 0.15
+  },
+  "wan/v2.6/text-to-image": {
+   "image": 0.03
+  },
+  "wan/v2.6/text-to-video": {
+   "video_second": 0.15
+  },
+  "xai/grok-imagine-image": {
+   "image": 0.02
+  },
+  "xai/grok-imagine-image/edit": {
+   "image": 0.022
+  },
+  "xai/grok-imagine-video/edit-video": {
+   "video_second": 0.07
+  },
+  "xai/grok-imagine-video/extend-video": {
+   "video_second": 0.07
+  },
+  "xai/grok-imagine-video/image-to-video": {
+   "video_second": 0.07
+  },
+  "xai/grok-imagine-video/reference-to-video": {
+   "video_second": 0.05
+  },
+  "xai/grok-imagine-video/text-to-video": {
+   "video_second": 0.07
+  },
+  "xai/grok-imagine-video/v1.5/image-to-video": {
+   "video_second": 0.14
+  },
+  "xai/grok-imagine-video/v1.5/lite/image-to-video": {
+   "video_second": 0.03
+  },
+  "xai/grok-imagine-video/v1.5/lite/text-to-video": {
+   "video_second": 0.03
+  },
+  "xai/grok-imagine-video/v1.5/reference-to-video": {
+   "video_second": 0.08
+  },
+  "xai/grok-imagine-video/v1.5/text-to-video": {
+   "video_second": 0.14
+  }
+ },
+ "google": {
+  "deep-research-max-preview-04-2026": {
+   "input_token": 2e-06,
+   "output_token": 1.2e-05
+  },
+  "deep-research-preview-04-2026": {
+   "input_token": 2e-06,
+   "output_token": 1.2e-05
+  },
+  "deep-research-pro-preview-12-2025": {
+   "input_token": 2e-06,
+   "output_token": 1.2e-05
+  },
+  "gemini-2.5-computer-use-preview-10-2025": {
+   "input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gemini-2.5-flash": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 2.5e-06
+  },
+  "gemini-2.5-flash-image": {
+   "image": 0.039
+  },
+  "gemini-2.5-flash-lite": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 4e-07
+  },
+  "gemini-2.5-flash-native-audio-latest": {
+   "input_token": 5e-07,
+   "output_token": 2e-06
+  },
+  "gemini-2.5-flash-native-audio-preview-09-2025": {
+   "input_token": 5e-07,
+   "output_token": 2e-06
+  },
+  "gemini-2.5-flash-native-audio-preview-12-2025": {
+   "input_token": 5e-07,
+   "output_token": 2e-06
+  },
+  "gemini-2.5-flash-preview-tts": {
+   "input_token": 5e-07,
+   "output_token": 1e-05
+  },
+  "gemini-2.5-pro": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gemini-2.5-pro-preview-tts": {
+   "input_token": 1e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 2e-05
+  },
+  "gemini-3-flash-preview": {
+   "input_token": 5e-07,
+   "cached_input_token": 5e-08,
+   "output_token": 3e-06
+  },
+  "gemini-3-pro-image": {
+   "image": 0.134
+  },
+  "gemini-3-pro-image-preview": {
+   "image": 0.134
+  },
+  "gemini-3.1-flash-image": {
+   "image": 0.045
+  },
+  "gemini-3.1-flash-image-preview": {
+   "image": 0.045
+  },
+  "gemini-3.1-flash-lite": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 1.5e-06
+  },
+  "gemini-3.1-flash-lite-image": {
+   "image": 0.0336
+  },
+  "gemini-3.1-flash-lite-preview": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 1.5e-06
+  },
+  "gemini-3.1-flash-live-preview": {
+   "input_token": 7.5e-07,
+   "output_token": 4.5e-06
+  },
+  "gemini-3.1-flash-tts-preview": {
+   "input_token": 1e-06,
+   "output_token": 2e-05
+  },
+  "gemini-3.1-pro-preview": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1.2e-05
+  },
+  "gemini-3.1-pro-preview-customtools": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1.2e-05
+  },
+  "gemini-3.5-flash": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 9e-06
+  },
+  "gemini-3.5-flash-lite": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 2.5e-06
+  },
+  "gemini-3.5-live-translate-preview": {
+   "input_token": 3.5e-06,
+   "output_token": 2.1e-05
+  },
+  "gemini-3.6-flash": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 3.75e-06
+  },
+  "gemini-3.7-flash": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 3.75e-06
+  },
+  "gemini-3.8-flash": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 3.75e-06
+  },
+  "gemini-3.8-flash-lite-tts": {
+   "input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "gemini-3.8-flash-tts": {
+   "input_token": 5e-07,
+   "output_token": 9e-06
+  },
+  "gemini-3.8-live": {
+   "input_token": 7.5e-07,
+   "output_token": 4.5e-06
+  },
+  "gemini-3.8-live-extended-thinking": {
+   "input_token": 7.5e-07,
+   "output_token": 4.5e-06
+  },
+  "gemini-4-argon": {
+   "input_token": 4e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-05
+  },
+  "gemini-4-carbon": {
+   "input_token": 4e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-05
+  },
+  "gemini-4-hydrogen": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 7.5e-08,
+   "output_token": 7.5e-06
+  },
+  "gemini-4-live": {
+   "input_token": 7.5e-07,
+   "output_token": 4.5e-06
+  },
+  "gemini-4-neon": {
+   "input_token": 3e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 1.5e-05
+  },
+  "gemini-decision-1": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "gemini-decision-2": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "gemini-embedding-001": {
+   "input_token": 1.5e-07,
+   "output_token": 0
+  },
+  "gemini-embedding-2": {
+   "input_token": 2e-07,
+   "output_token": 0
+  },
+  "gemini-embedding-2-preview": {
+   "input_token": 2e-07,
+   "output_token": 0
+  },
+  "gemini-exp-1114": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "gemini-exp-1206": {
+   "input_token": 3e-07,
+   "output_token": 2.5e-06,
+   "cached_input_token": 3e-08
+  },
+  "gemini-flash-latest": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 3.75e-06
+  },
+  "gemini-flash-lite-latest": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 2.5e-06
+  },
+  "gemini-gemma-2-27b-it": {
+   "input_token": 3.5e-07,
+   "output_token": 1.05e-06
+  },
+  "gemini-gemma-2-9b-it": {
+   "input_token": 3.5e-07,
+   "output_token": 1.05e-06
+  },
+  "gemini-helium": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 7.5e-08,
+   "output_token": 7.5e-06
+  },
+  "gemini-live-1": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 3.75e-08,
+   "output_token": 4.5e-06
+  },
+  "gemini-live-2.5-flash-preview-native-audio-09-2025": {
+   "input_token": 5e-07,
+   "output_token": 2e-06
+  },
+  "gemini-live-duplex-1": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 7.5e-08,
+   "output_token": 7.5e-06
+  },
+  "gemini-nano-banana-2.1": {
+   "image": 0.0336
+  },
+  "gemini-nano-banana-3": {
+   "image": 0.0336
+  },
+  "gemini-omni-1.1-flash": {
+   "input_token": 1.5e-06,
+   "output_token": 9e-06
+  },
+  "gemini-omni-1.2-flash": {
+   "input_token": 1.5e-06,
+   "output_token": 9e-06
+  },
+  "gemini-omni-flash-preview": {
+   "input_token": 1.5e-06,
+   "output_token": 9e-06
+  },
+  "gemini-pro-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1.2e-05
+  },
+  "gemini-robotics-er-2-preview": {
+   "input_token": 1e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 5e-06
+  },
+  "gemini-robotics-er-2-streaming-preview": {
+   "input_token": 1e-06,
+   "output_token": 5e-06
+  },
+  "gemma-3-27b-it": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "gemma-4-31b-it": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "genie-4": {
+   "input_token": 1.5e-06,
+   "output_token": 9e-06
+  },
+  "learnlm-1.5-pro-experimental": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-3-clip-preview": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-3-pro-preview": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-3.5": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-3.5-clip-preview": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-3.5-pro-preview": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "lyria-4": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "lyria-realtime-exp": {
+   "input_token": 0,
+   "output_token": 0
+  },
+  "nano-banana-pro-preview": {
+   "image": 0.134
+  },
+  "veo-3.1-fast-generate-001": {
+   "video_second": 0.1
+  },
+  "veo-3.1-fast-generate-preview": {
+   "video_second": 0.1
+  },
+  "veo-3.1-generate-001": {
+   "video_second": 0.4
+  },
+  "veo-3.1-generate-preview": {
+   "video_second": 0.4
+  },
+  "veo-3.1-lite-generate-preview": {
+   "video_second": 0.05
+  }
+ },
+ "groq": {
+  "canopylabs/orpheus-arabic-saudi": {
+   "character": 4e-05
+  },
+  "canopylabs/orpheus-v1-english": {
+   "character": 2.2e-05
+  },
+  "llama-3.3-70b-versatile": {
+   "input_token": 5.9e-07,
+   "output_token": 7.9e-07
+  },
+  "meta-llama/llama-prompt-guard-2-22m": {
+   "input_token": 3e-08,
+   "output_token": 3e-08
+  },
+  "meta-llama/llama-prompt-guard-2-86m": {
+   "input_token": 4e-08,
+   "output_token": 4e-08
+  },
+  "openai/gpt-oss-120b": {
+   "input_token": 3.3e-07,
+   "cached_input_token": 1.65e-07,
+   "output_token": 7.1e-07
+  },
+  "openai/gpt-oss-20b": {
+   "input_token": 1.7e-07,
+   "cached_input_token": 9e-08,
+   "output_token": 3.6e-07
+  },
+  "openai/gpt-oss-safeguard-20b": {
+   "input_token": 1.7e-07,
+   "cached_input_token": 9e-08,
+   "output_token": 3.6e-07
+  },
+  "qwen/qwen3.8-27b": {
+   "input_token": 8e-07,
+   "output_token": 4e-06
+  },
+  "whisper-large-v3": {
+   "audio_second": 3.083e-05
+  },
+  "whisper-large-v3-turbo": {
+   "audio_second": 1.111e-05
+  }
+ },
+ "mistral": {
+  "codestral-2508": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 9e-07
+  },
+  "codestral-embed": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08
+  },
+  "codestral-embed-2505": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08
+  },
+  "codestral-latest": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 9e-07
+  },
+  "codestral-mamba-latest": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 2.5e-07
+  },
+  "deepseek-v4-1-flash-1017": {
+   "input_token": 3e-07,
+   "cached_input_token": 7e-09,
+   "output_token": 1.2e-06
+  },
+  "deepseek-v4-1-flash-1214": {
+   "input_token": 3e-07,
+   "cached_input_token": 7e-09,
+   "output_token": 1.2e-06
+  },
+  "devstral-latest": {
+   "input_token": 4e-07,
+   "cached_input_token": 4e-08,
+   "output_token": 2e-06
+  },
+  "devstral-medium-latest": {
+   "input_token": 4e-07,
+   "cached_input_token": 4e-08,
+   "output_token": 2e-06
+  },
+  "devstral-small-latest": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 3e-07
+  },
+  "glm-5-2": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "glm-5-latest": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "labs-leanstral-1-5": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "labs-leanstral-1-5-1": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "magistral-medium-latest": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "magistral-small-latest": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 6e-07
+  },
+  "ministral-14b-2512": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 2e-07
+  },
+  "ministral-14b-latest": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 2e-07
+  },
+  "ministral-3-14b-2512": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 2e-07
+  },
+  "ministral-3-3b-2512": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 1e-07
+  },
+  "ministral-3-8b-2512": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 1.5e-07
+  },
+  "ministral-3b-2512": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 1e-07
+  },
+  "ministral-3b-latest": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 1e-07
+  },
+  "ministral-8b-2512": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 1.5e-07
+  },
+  "ministral-8b-latest": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 1.5e-07
+  },
+  "mistral-5-0-flash": {
+   "input_token": 2.1e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 6e-07
+  },
+  "mistral-5-0-nano": {
+   "input_token": 1.05e-07,
+   "cached_input_token": 1.25e-08,
+   "output_token": 3e-07
+  },
+  "mistral-5-flash": {
+   "input_token": 2.1e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 6e-07
+  },
+  "mistral-5-nano": {
+   "input_token": 1.05e-07,
+   "cached_input_token": 1.25e-08,
+   "output_token": 3e-07
+  },
+  "mistral-code-agent-latest": {
+   "input_token": 4e-07,
+   "cached_input_token": 4e-08,
+   "output_token": 2e-06
+  },
+  "mistral-code-fim-latest": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 9e-07
+  },
+  "mistral-code-latest": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 9e-07
+  },
+  "mistral-embed": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08
+  },
+  "mistral-embed-2312": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08
+  },
+  "mistral-large-2512": {
+   "input_token": 5e-07,
+   "cached_input_token": 5e-08,
+   "output_token": 1.5e-06
+  },
+  "mistral-large-3": {
+   "input_token": 5e-07,
+   "cached_input_token": 5e-08,
+   "output_token": 1.5e-06
+  },
+  "mistral-large-4": {
+   "input_token": 7e-07,
+   "cached_input_token": 7e-08,
+   "output_token": 2.1e-06
+  },
+  "mistral-large-4-0": {
+   "input_token": 7e-07,
+   "cached_input_token": 7e-08,
+   "output_token": 2.1e-06
+  },
+  "mistral-large-latest": {
+   "input_token": 7e-07,
+   "cached_input_token": 7e-08,
+   "output_token": 2.1e-06
+  },
+  "mistral-medium": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-medium-2604": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-medium-3": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-medium-3-5": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-medium-3.5": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-medium-latest": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-moderation-2603": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "mistral-small": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 3e-07
+  },
+  "mistral-small-2603": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 6e-07
+  },
+  "mistral-small-latest": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 6e-07
+  },
+  "mistral-tiny": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 2.5e-07
+  },
+  "mistral-vibe-cli-fast": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 1.5e-08,
+   "output_token": 6e-07
+  },
+  "mistral-vibe-cli-latest": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "mistral-vibe-cli-with-tools": {
+   "input_token": 1.5e-06,
+   "cached_input_token": 1.5e-07,
+   "output_token": 7.5e-06
+  },
+  "open-mistral-nemo": {
+   "input_token": 3e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 3e-07
+  },
+  "pixtral-large-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 6e-06
+  },
+  "voxtral-mini-2602": {
+   "audio_second": 5e-05
+  },
+  "voxtral-mini-latest": {
+   "audio_second": 5e-05
+  },
+  "voxtral-mini-realtime-2602": {
+   "audio_second": 0.0001
+  },
+  "voxtral-mini-realtime-latest": {
+   "audio_second": 0.0001
+  },
+  "voxtral-mini-transcribe-3": {
+   "audio_second": 5.83333e-05
+  },
+  "voxtral-mini-transcribe-3-0": {
+   "audio_second": 5.83333e-05
+  },
+  "voxtral-mini-transcribe-3-1": {
+   "audio_second": 5.83333e-05
+  },
+  "voxtral-mini-transcribe-latest": {
+   "audio_second": 5.83333e-05
+  },
+  "voxtral-mini-transcribe-realtime-2602": {
+   "audio_second": 0.0001
+  },
+  "voxtral-mini-transcribe-realtime-3": {
+   "audio_second": 0.000133333
+  },
+  "voxtral-mini-transcribe-realtime-3-0": {
+   "audio_second": 0.000133333
+  },
+  "voxtral-mini-transcribe-realtime-3-1": {
+   "audio_second": 0.000133333
+  },
+  "voxtral-mini-transcribe-realtime-latest": {
+   "audio_second": 0.000133333
+  },
+  "voxtral-mini-tts-2603": {
+   "character": 1.6e-05
+  },
+  "voxtral-mini-tts-3": {
+   "character": 1.3e-05
+  },
+  "voxtral-mini-tts-3-0": {
+   "character": 1.3e-05
+  },
+  "voxtral-mini-tts-3-1": {
+   "character": 1.3e-05
+  },
+  "voxtral-mini-tts-latest": {
+   "character": 1.3e-05
+  },
+  "voxtral-small-2507": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 3e-07
+  },
+  "voxtral-small-latest": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 3e-07
+  },
+  "voxtral-small-transcribe-3": {
+   "audio_second": 6.66667e-05
+  },
+  "voxtral-small-transcribe-3-0": {
+   "audio_second": 6.66667e-05
+  },
+  "voxtral-small-transcribe-3-1": {
+   "audio_second": 6.66667e-05
+  },
+  "voxtral-small-transcribe-latest": {
+   "audio_second": 6.66667e-05
+  },
+  "zai-glm-5": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "zai-glm-5-2": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "zai-glm-5-3": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "zai-glm-5-3-flash": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 3e-08,
+   "output_token": 5e-07
+  },
+  "zai-glm-5-4": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  },
+  "zai-glm-latest": {
+   "input_token": 1.4e-06,
+   "cached_input_token": 1.4e-07,
+   "output_token": 4.4e-06
+  }
+ },
+ "openai": {
+  "chat-latest": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "computer-use-preview": {
+   "input_token": 3e-06,
+   "output_token": 1.2e-05
+  },
+  "computer-use-preview-2025-03-11": {
+   "input_token": 3e-06,
+   "output_token": 1.2e-05
+  },
+  "daybreak-blue-latest": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "daybreak-red-latest": {
+   "input_token": 1.25e-05,
+   "cached_input_token": 1.25e-06,
+   "output_token": 7.5e-05
+  },
+  "ft:gpt-3.5-turbo": {
+   "input_token": 3e-06,
+   "output_token": 6e-06
+  },
+  "ft:gpt-3.5-turbo-0125": {
+   "input_token": 3e-06,
+   "output_token": 6e-06
+  },
+  "ft:gpt-3.5-turbo-0613": {
+   "input_token": 3e-06,
+   "output_token": 6e-06
+  },
+  "ft:gpt-3.5-turbo-1106": {
+   "input_token": 3e-06,
+   "output_token": 6e-06
+  },
+  "ft:gpt-4-0613": {
+   "input_token": 3e-05,
+   "output_token": 6e-05
+  },
+  "ft:gpt-4.1-2025-04-14": {
+   "input_token": 3e-06,
+   "cached_input_token": 7.5e-07,
+   "output_token": 1.2e-05
+  },
+  "ft:gpt-4.1-mini-2025-04-14": {
+   "input_token": 8e-07,
+   "cached_input_token": 2e-07,
+   "output_token": 3.2e-06
+  },
+  "ft:gpt-4.1-nano-2025-04-14": {
+   "input_token": 2e-07,
+   "cached_input_token": 5e-08,
+   "output_token": 8e-07
+  },
+  "ft:gpt-4o-2024-08-06": {
+   "input_token": 3.75e-06,
+   "cached_input_token": 1.875e-06,
+   "output_token": 1.5e-05
+  },
+  "ft:gpt-4o-2024-11-20": {
+   "input_token": 3.75e-06,
+   "output_token": 1.5e-05
+  },
+  "ft:gpt-4o-mini-2024-07-18": {
+   "input_token": 3e-07,
+   "cached_input_token": 1.5e-07,
+   "output_token": 1.2e-06
+  },
+  "ft:o4-mini-2025-04-16": {
+   "input_token": 4e-06,
+   "cached_input_token": 1e-06,
+   "output_token": 1.6e-05
+  },
+  "gpt-3.5-turbo": {
+   "input_token": 5e-07,
+   "output_token": 1.5e-06
+  },
+  "gpt-3.5-turbo-0125": {
+   "input_token": 5e-07,
+   "output_token": 1.5e-06
+  },
+  "gpt-3.5-turbo-1106": {
+   "input_token": 1e-06,
+   "output_token": 2e-06
+  },
+  "gpt-3.5-turbo-16k": {
+   "input_token": 3e-06,
+   "output_token": 4e-06
+  },
+  "gpt-4": {
+   "input_token": 3e-05,
+   "output_token": 6e-05
+  },
+  "gpt-4-0613": {
+   "input_token": 3e-05,
+   "output_token": 6e-05
+  },
+  "gpt-4-1106-preview": {
+   "input_token": 1e-05,
+   "output_token": 3e-05
+  },
+  "gpt-4-turbo": {
+   "input_token": 1e-05,
+   "output_token": 3e-05
+  },
+  "gpt-4-turbo-2024-04-09": {
+   "input_token": 1e-05,
+   "output_token": 3e-05
+  },
+  "gpt-4.1": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "gpt-4.1-2025-04-14": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "gpt-4.1-mini": {
+   "input_token": 4e-07,
+   "cached_input_token": 1e-07,
+   "output_token": 1.6e-06
+  },
+  "gpt-4.1-mini-2025-04-14": {
+   "input_token": 4e-07,
+   "cached_input_token": 1e-07,
+   "output_token": 1.6e-06
+  },
+  "gpt-4.1-nano": {
+   "input_token": 1e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 4e-07
+  },
+  "gpt-4.1-nano-2025-04-14": {
+   "input_token": 1e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 4e-07
+  },
+  "gpt-4o": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-2024-05-13": {
+   "input_token": 5e-06,
+   "output_token": 1.5e-05
+  },
+  "gpt-4o-2024-08-06": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-2024-11-20": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-audio-preview-2024-12-17": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-audio-preview-2025-06-03": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-mini": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 6e-07
+  },
+  "gpt-4o-mini-2024-07-18": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 6e-07
+  },
+  "gpt-4o-mini-audio-preview-2024-12-17": {
+   "input_token": 1.5e-07,
+   "output_token": 6e-07
+  },
+  "gpt-4o-mini-realtime-preview-2024-12-17": {
+   "input_token": 6e-07,
+   "cached_input_token": 3e-07,
+   "output_token": 2.4e-06
+  },
+  "gpt-4o-mini-search-preview": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 6e-07
+  },
+  "gpt-4o-mini-search-preview-2025-03-11": {
+   "input_token": 1.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 6e-07
+  },
+  "gpt-4o-mini-transcribe": {
+   "audio_second": 5e-05
+  },
+  "gpt-4o-mini-transcribe-2025-03-20": {
+   "audio_second": 5e-05
+  },
+  "gpt-4o-mini-transcribe-2025-12-15": {
+   "audio_second": 5e-05
+  },
+  "gpt-4o-mini-tts": {
+   "input_token": 6e-07,
+   "output_token": 1e-05
+  },
+  "gpt-4o-mini-tts-2025-03-20": {
+   "input_token": 6e-07,
+   "output_token": 1e-05
+  },
+  "gpt-4o-mini-tts-2025-12-15": {
+   "input_token": 6e-07,
+   "output_token": 1e-05
+  },
+  "gpt-4o-search-preview": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-search-preview-2025-03-11": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "gpt-4o-transcribe": {
+   "audio_second": 0.0001
+  },
+  "gpt-4o-transcribe-diarize": {
+   "audio_second": 0.0001
+  },
+  "gpt-5": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-2025-08-07": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-chat": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-chat-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-codex": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-mini": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 2e-06
+  },
+  "gpt-5-mini-2025-08-07": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 2e-06
+  },
+  "gpt-5-nano": {
+   "input_token": 5e-08,
+   "cached_input_token": 5e-09,
+   "output_token": 4e-07
+  },
+  "gpt-5-nano-2025-08-07": {
+   "input_token": 5e-08,
+   "cached_input_token": 5e-09,
+   "output_token": 4e-07
+  },
+  "gpt-5-pro": {
+   "input_token": 1.5e-05,
+   "output_token": 0.00012
+  },
+  "gpt-5-pro-2025-10-06": {
+   "input_token": 1.5e-05,
+   "output_token": 0.00012
+  },
+  "gpt-5-search-api": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5-search-api-2025-10-14": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1-2025-11-13": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1-chat-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1-codex": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1-codex-max": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 1.25e-07,
+   "output_token": 1e-05
+  },
+  "gpt-5.1-codex-mini": {
+   "input_token": 2.5e-07,
+   "cached_input_token": 2.5e-08,
+   "output_token": 2e-06
+  },
+  "gpt-5.2": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.2-2025-12-11": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.2-chat-latest": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.2-codex": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.2-pro": {
+   "input_token": 2.1e-05,
+   "output_token": 0.000168
+  },
+  "gpt-5.2-pro-2025-12-11": {
+   "input_token": 2.1e-05,
+   "output_token": 0.000168
+  },
+  "gpt-5.3-chat-latest": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.3-codex": {
+   "input_token": 1.75e-06,
+   "cached_input_token": 1.75e-07,
+   "output_token": 1.4e-05
+  },
+  "gpt-5.4": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 2.5e-07,
+   "output_token": 1.5e-05
+  },
+  "gpt-5.4-2026-03-05": {
+   "input_token": 2.5e-06,
+   "cached_input_token": 2.5e-07,
+   "output_token": 1.5e-05
+  },
+  "gpt-5.4-mini": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 4.5e-06
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "input_token": 7.5e-07,
+   "cached_input_token": 7.5e-08,
+   "output_token": 4.5e-06
+  },
+  "gpt-5.4-nano": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 1.25e-06
+  },
+  "gpt-5.4-nano-2026-03-17": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 1.25e-06
+  },
+  "gpt-5.4-pro": {
+   "input_token": 3e-05,
+   "output_token": 0.00018
+  },
+  "gpt-5.4-pro-2026-03-05": {
+   "input_token": 3e-05,
+   "output_token": 0.00018
+  },
+  "gpt-5.5": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "gpt-5.5-2026-04-23": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "gpt-5.5-cyber": {
+   "input_token": 1.25e-05,
+   "cached_input_token": 1.25e-06,
+   "output_token": 7.5e-05
+  },
+  "gpt-5.5-cyber-preview": {
+   "input_token": 1.25e-05,
+   "cached_input_token": 1.25e-06,
+   "output_token": 7.5e-05
+  },
+  "gpt-5.5-pro": {
+   "input_token": 3e-05,
+   "output_token": 0.00018
+  },
+  "gpt-5.5-pro-2026-04-23": {
+   "input_token": 3e-05,
+   "output_token": 0.00018
+  },
+  "gpt-5.6": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "gpt-5.6-cyber": {
+   "input_token": 1.25e-05,
+   "cached_input_token": 1.25e-06,
+   "output_token": 7.5e-05
+  },
+  "gpt-5.6-luna": {
+   "input_token": 2e-07,
+   "cached_input_token": 2e-08,
+   "output_token": 1.2e-06
+  },
+  "gpt-5.6-sol": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "gpt-5.6-terra": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1.2e-05
+  },
+  "gpt-6-astra": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "gpt-6-astra-healthcare": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "gpt-6-astra-law": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "gpt-6-cyber": {
+   "input_token": 2e-05,
+   "cached_input_token": 2e-06,
+   "output_token": 0.0001
+  },
+  "gpt-6-luna": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 5e-07
+  },
+  "gpt-6-luna-healthcare": {
+   "input_token": 1e-07,
+   "cached_input_token": 1e-08,
+   "output_token": 5e-07
+  },
+  "gpt-6-rosalind": {
+   "input_token": 1e-05,
+   "cached_input_token": 1e-06,
+   "output_token": 5e-05
+  },
+  "gpt-6-sol": {
+   "input_token": 2e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 1e-05
+  },
+  "gpt-6.1-sol": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  },
+  "gpt-6.1-sol-healthcare": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  },
+  "gpt-6.1-terra": {
+   "input_token": 1e-06,
+   "cached_input_token": 5e-08,
+   "output_token": 5e-06
+  },
+  "gpt-6.1-terra-healthcare": {
+   "input_token": 1e-06,
+   "cached_input_token": 5e-08,
+   "output_token": 5e-06
+  },
+  "gpt-6.2-astra": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-6.2-astra-healthcare": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-6.2-astra-law": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-6.2-cyber": {
+   "input_token": 4e-05,
+   "cached_input_token": 2e-06,
+   "output_token": 0.0002
+  },
+  "gpt-6.2-sol": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  },
+  "gpt-6.2-sol-healthcare": {
+   "input_token": 2e-06,
+   "cached_input_token": 1e-07,
+   "output_token": 1e-05
+  },
+  "gpt-6.3-astra": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-6.3-astra-healthcare": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-6.3-astra-law": {
+   "input_token": 8e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 4e-05
+  },
+  "gpt-audio": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "gpt-audio-1.5": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "gpt-audio-2025-08-28": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "gpt-audio-mini": {
+   "input_token": 6e-07,
+   "output_token": 2.4e-06
+  },
+  "gpt-audio-mini-2025-10-06": {
+   "input_token": 6e-07,
+   "output_token": 2.4e-06
+  },
+  "gpt-audio-mini-2025-12-15": {
+   "input_token": 6e-07,
+   "output_token": 2.4e-06
+  },
+  "gpt-daybreak-blue-latest": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 3e-05
+  },
+  "gpt-daybreak-red-latest": {
+   "input_token": 1.25e-05,
+   "cached_input_token": 1.25e-06,
+   "output_token": 7.5e-05
+  },
+  "gpt-image-1": {
+   "image": 0.042
+  },
+  "gpt-image-1-mini": {
+   "image": 0.011
+  },
+  "gpt-image-1.5": {
+   "image": 0.009
+  },
+  "gpt-image-1.5-2025-12-16": {
+   "image": 0.009
+  },
+  "gpt-live-transcribe": {
+   "audio_second": 0.000283333333333
+  },
+  "gpt-realtime": {
+   "input_token": 4e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 1.6e-05
+  },
+  "gpt-realtime-1.5": {
+   "input_token": 4e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 1.6e-05
+  },
+  "gpt-realtime-2": {
+   "input_token": 4e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 2.4e-05
+  },
+  "gpt-realtime-2.1": {
+   "input_token": 4e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 2.4e-05
+  },
+  "gpt-realtime-2.1-mini": {
+   "input_token": 6e-07,
+   "cached_input_token": 6e-08,
+   "output_token": 2.4e-06
+  },
+  "gpt-realtime-2025-08-28": {
+   "input_token": 4e-06,
+   "cached_input_token": 4e-07,
+   "output_token": 1.6e-05
+  },
+  "gpt-realtime-mini": {
+   "input_token": 6e-07,
+   "cached_input_token": 6e-08,
+   "output_token": 2.4e-06
+  },
+  "gpt-realtime-mini-2025-12-15": {
+   "input_token": 6e-07,
+   "cached_input_token": 6e-08,
+   "output_token": 2.4e-06
+  },
+  "gpt-realtime-whisper": {
+   "audio_second": 0.000283333333333
+  },
+  "gpt-rosalind-discovery": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "gpt-rosalind-research": {
+   "input_token": 5e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 2.5e-05
+  },
+  "gpt-transcribe": {
+   "audio_second": 7.5e-05
+  },
+  "o1": {
+   "input_token": 1.5e-05,
+   "cached_input_token": 7.5e-06,
+   "output_token": 6e-05
+  },
+  "o1-2024-12-17": {
+   "input_token": 1.5e-05,
+   "cached_input_token": 7.5e-06,
+   "output_token": 6e-05
+  },
+  "o1-pro": {
+   "input_token": 0.00015,
+   "output_token": 0.0006
+  },
+  "o1-pro-2025-03-19": {
+   "input_token": 0.00015,
+   "output_token": 0.0006
+  },
+  "o3": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "o3-2025-04-16": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "o3-deep-research": {
+   "input_token": 1e-05,
+   "cached_input_token": 2.5e-06,
+   "output_token": 4e-05
+  },
+  "o3-deep-research-2025-06-26": {
+   "input_token": 1e-05,
+   "cached_input_token": 2.5e-06,
+   "output_token": 4e-05
+  },
+  "o3-mini": {
+   "input_token": 1.1e-06,
+   "cached_input_token": 5.5e-07,
+   "output_token": 4.4e-06
+  },
+  "o3-mini-2025-01-31": {
+   "input_token": 1.1e-06,
+   "cached_input_token": 5.5e-07,
+   "output_token": 4.4e-06
+  },
+  "o3-pro": {
+   "input_token": 2e-05,
+   "output_token": 8e-05
+  },
+  "o3-pro-2025-06-10": {
+   "input_token": 2e-05,
+   "output_token": 8e-05
+  },
+  "o4-mini": {
+   "input_token": 1.1e-06,
+   "cached_input_token": 2.75e-07,
+   "output_token": 4.4e-06
+  },
+  "o4-mini-2025-04-16": {
+   "input_token": 1.1e-06,
+   "cached_input_token": 2.75e-07,
+   "output_token": 4.4e-06
+  },
+  "o4-mini-deep-research": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "o4-mini-deep-research-2025-06-26": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 8e-06
+  },
+  "omni-moderation-2024-09-26": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "omni-moderation-csam-latest": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "omni-moderation-latest": {
+   "input_token": 0.0,
+   "output_token": 0.0
+  },
+  "text-embedding-3-large": {
+   "input_token": 1.3e-07,
+   "output_token": 0.0
+  },
+  "text-embedding-3-small": {
+   "input_token": 2e-08,
+   "output_token": 0.0
+  },
+  "text-embedding-ada-002": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "text-embedding-ada-002-v2": {
+   "input_token": 1e-07,
+   "output_token": 0.0
+  },
+  "tts-1": {
+   "character": 1.5e-05
+  },
+  "tts-1-1106": {
+   "character": 1.5e-05
+  },
+  "tts-1-hd": {
+   "character": 3e-05
+  },
+  "tts-1-hd-1106": {
+   "character": 3e-05
+  },
+  "whisper-1": {
+   "audio_second": 0.0001
+  }
+ },
+ "replicate": {
+  "alibaba/happyhorse-1.0": {
+   "video_second": 0.28
+  },
+  "alibaba/happyhorse-1.1": {
+   "video_second": 0.18
+  },
+  "alibaba/qwen-image-3": {
+   "image": 0.03
+  },
+  "alibaba/qwen-image-3-pro": {
+   "image": 0.04
+  },
+  "alibaba/wan-3": {
+   "video_second": 0.2
+  },
+  "alibaba/wan-3-prime": {
+   "video_second": 0.28
+  },
+  "anthropic/claude-3.5-haiku": {
+   "input_token": 1e-06,
+   "output_token": 5e-06
+  },
+  "anthropic/claude-3.5-sonnet": {
+   "input_token": 3.75e-06,
+   "output_token": 1.875e-05
+  },
+  "anthropic/claude-3.7-sonnet": {
+   "input_token": 3e-06,
+   "output_token": 1.5e-05
+  },
+  "anthropic/claude-4-sonnet": {
+   "input_token": 3e-06,
+   "output_token": 1.5e-05
+  },
+  "anthropic/claude-4.5-haiku": {
+   "input_token": 1e-06,
+   "output_token": 5e-06
+  },
+  "anthropic/claude-4.5-sonnet": {
+   "input_token": 3e-06,
+   "output_token": 1.5e-05
+  },
+  "anthropic/claude-fable-5": {
+   "input_token": 1e-05,
+   "output_token": 5e-05
+  },
+  "anthropic/claude-fable-5.2": {
+   "input_token": 8e-06,
+   "output_token": 4e-05
+  },
+  "anthropic/claude-opus-4.6": {
+   "input_token": 5e-06,
+   "output_token": 2.5e-05
+  },
+  "anthropic/claude-opus-4.7": {
+   "input_token": 5e-06,
+   "output_token": 2.5e-05
+  },
+  "anthropic/claude-opus-5.5": {
+   "input_token": 4e-06,
+   "output_token": 2e-05
+  },
+  "anthropic/claude-sonnet-4.6": {
+   "input_token": 3e-06,
+   "output_token": 1.5e-05
+  },
+  "anthropic/claude-sonnet-5": {
+   "input_token": 2e-06,
+   "output_token": 1e-05
+  },
+  "black-forest-labs/flux-1.1-pro": {
+   "image": 0.04
+  },
+  "black-forest-labs/flux-1.1-pro-ultra": {
+   "image": 0.06
+  },
+  "black-forest-labs/flux-1.1-pro-ultra-finetuned": {
+   "image": 0.07
+  },
+  "black-forest-labs/flux-canny-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-canny-pro": {
+   "image": 0.05
+  },
+  "black-forest-labs/flux-depth-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-depth-pro": {
+   "image": 0.05
+  },
+  "black-forest-labs/flux-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-dev-lora": {
+   "image": 0.032
+  },
+  "black-forest-labs/flux-fill-dev": {
+   "image": 0.04
+  },
+  "black-forest-labs/flux-fill-pro": {
+   "image": 0.05
+  },
+  "black-forest-labs/flux-kontext-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-kontext-dev-lora": {
+   "image": 0.032
+  },
+  "black-forest-labs/flux-kontext-max": {
+   "image": 0.08
+  },
+  "black-forest-labs/flux-kontext-pro": {
+   "image": 0.04
+  },
+  "black-forest-labs/flux-krea-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-pro": {
+   "image": 0.055
+  },
+  "black-forest-labs/flux-pro-finetuned": {
+   "image": 0.06
+  },
+  "black-forest-labs/flux-redux-dev": {
+   "image": 0.025
+  },
+  "black-forest-labs/flux-redux-schnell": {
+   "image": 0.003
+  },
+  "black-forest-labs/flux-schnell": {
+   "image": 0.003
+  },
+  "black-forest-labs/flux-schnell-lora": {
+   "image": 0.02
+  },
+  "bria/eraser": {
+   "image": 0.04
+  },
+  "bria/expand-image": {
+   "image": 0.04
+  },
+  "bria/fibo": {
+   "image": 0.04
+  },
+  "bria/fibo-edit": {
+   "image": 0.04
+  },
+  "bria/generate-background": {
+   "image": 0.04
+  },
+  "bria/genfill": {
+   "image": 0.04
+  },
+  "bria/image-3.2": {
+   "image": 0.04
+  },
+  "bria/increase-resolution": {
+   "image": 0.04
+  },
+  "bria/product-cutout": {
+   "image": 0.04
+  },
+  "bria/product-packshot": {
+   "image": 0.04
+  },
+  "bria/product-shadow": {
+   "image": 0.04
+  },
+  "bria/remove-background": {
+   "image": 0.018
+  },
+  "bria/video-erase-object": {
+   "video_second": 0.05
+  },
+  "bria/video-increase-resolution": {
+   "video_second": 0.05
+  },
+  "bria/video-remove-background": {
+   "video_second": 0.05
+  },
+  "bytedance/dreamactor-m2.0": {
+   "video_second": 0.05
+  },
+  "bytedance/dreamina-3.1": {
+   "image": 0.03
+  },
+  "bytedance/omni-human": {
+   "video_second": 0.14
+  },
+  "bytedance/omni-human-1.5": {
+   "video_second": 0.16
+  },
+  "bytedance/seedance-1-lite": {
+   "video_second": 0.036
+  },
+  "bytedance/seedance-1-pro": {
+   "video_second": 0.15
+  },
+  "bytedance/seedance-1-pro-fast": {
+   "video_second": 0.06
+  },
+  "bytedance/seedream-3": {
+   "image": 0.03
+  },
+  "bytedance/seedream-4": {
+   "image": 0.03
+  },
+  "bytedance/seedream-4.5": {
+   "image": 0.04
+  },
+  "bytedance/seedream-5-lite": {
+   "image": 0.035
+  },
+  "decart/lucy-edit-2": {
+   "video_second": 0.04
+  },
+  "deepseek-ai/deepseek-r1": {
+   "input_token": 3.75e-06,
+   "output_token": 1e-05
+  },
+  "deepseek-ai/deepseek-v3": {
+   "input_token": 1.45e-06,
+   "output_token": 1.45e-06
+  },
+  "deepseek-ai/deepseek-v3.1": {
+   "input_token": 6.72e-07,
+   "output_token": 2.016e-06
+  },
+  "easel/ai-avatars": {
+   "image": 0.05
+  },
+  "elevenlabs/flash-v2.5": {
+   "character": 5e-05
+  },
+  "elevenlabs/turbo-v2.5": {
+   "character": 5e-05
+  },
+  "elevenlabs/v2-multilingual": {
+   "character": 0.0001
+  },
+  "elevenlabs/v3": {
+   "character": 0.0001
+  },
+  "flux-kontext-apps/cartoonify": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/change-haircut": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/depth-of-field": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/face-to-many-kontext": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/filters": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/iconic-locations": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/impossible-scenarios": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/multi-image-kontext-max": {
+   "image": 0.08
+  },
+  "flux-kontext-apps/multi-image-kontext-pro": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/multi-image-list": {
+   "image": 0.08
+  },
+  "flux-kontext-apps/portrait-series": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/professional-headshot": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/restore-image": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/restyle-video-frame": {
+   "image": 0.04
+  },
+  "flux-kontext-apps/text-removal": {
+   "image": 0.04
+  },
+  "google/gemini-2.5-flash": {
+   "input_token": 3e-07,
+   "output_token": 2.5e-06
+  },
+  "google/gemini-2.5-flash-image": {
+   "image": 0.039
+  },
+  "google/gemini-3-flash": {
+   "input_token": 5e-07,
+   "output_token": 3e-06
+  },
+  "google/gemini-3-pro": {
+   "input_token": 2e-06,
+   "output_token": 1.2e-05
+  },
+  "google/gemini-3.1-flash-tts": {
+   "input_token": 2e-06,
+   "output_token": 4e-05
+  },
+  "google/gemini-3.1-pro": {
+   "input_token": 2e-06,
+   "output_token": 1.2e-05
+  },
+  "google/gemini-3.5-flash": {
+   "input_token": 1.5e-06,
+   "output_token": 9e-06
+  },
+  "google/gemini-3.8-flash-lite-tts": {
+   "input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "google/gemini-3.8-flash-tts": {
+   "input_token": 5e-07,
+   "output_token": 9e-06
+  },
+  "google/gemini-4-carbon": {
+   "input_token": 4e-06,
+   "output_token": 2e-05
+  },
+  "google/nano-banana": {
+   "image": 0.039
+  },
+  "google/nano-banana-2": {
+   "image": 0.067
+  },
+  "google/nano-banana-2-lite": {
+   "image": 0.034
+  },
+  "google/nano-banana-2.1": {
+   "image": 0.0336
+  },
+  "heygen/avatar-iv": {
+   "video_second": 0.075
+  },
+  "heygen/avatar-v": {
+   "video_second": 0.075
+  },
+  "heygen/lipsync-precision": {
+   "video_second": 0.0667
+  },
+  "heygen/lipsync-speed": {
+   "video_second": 0.0333
+  },
+  "heygen/video-agent": {
+   "video_second": 0.0333
+  },
+  "ibm-granite/granite-20b-code-instruct-8k": {
+   "input_token": 1e-07,
+   "output_token": 5e-07
+  },
+  "ibm-granite/granite-3.0-2b-instruct": {
+   "input_token": 3e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-3.0-8b-instruct": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-3.1-2b-instruct": {
+   "input_token": 3e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-3.1-8b-instruct": {
+   "input_token": 3e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-3.2-8b-instruct": {
+   "input_token": 3e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-3.3-8b-instruct": {
+   "input_token": 3e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-4.0-h-small": {
+   "input_token": 6e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-4.1-8b": {
+   "input_token": 6e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-4.2-8b": {
+   "input_token": 6e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-8b-code-instruct-128k": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-vision-3.3-2b": {
+   "input_token": 0.0,
+   "output_token": 2.5e-07
+  },
+  "ibm-granite/granite-vision-4.1-4b": {
+   "input_token": 6e-08,
+   "output_token": 2.5e-07
+  },
+  "ideogram-ai/ideogram-v2": {
+   "image": 0.08
+  },
+  "ideogram-ai/ideogram-v2-turbo": {
+   "image": 0.05
+  },
+  "ideogram-ai/ideogram-v2a": {
+   "image": 0.04
+  },
+  "ideogram-ai/ideogram-v2a-turbo": {
+   "image": 0.025
+  },
+  "ideogram-ai/ideogram-v3-balanced": {
+   "image": 0.06
+  },
+  "ideogram-ai/ideogram-v3-quality": {
+   "image": 0.09
+  },
+  "ideogram-ai/ideogram-v3-turbo": {
+   "image": 0.03
+  },
+  "ideogram-ai/ideogram-v4-balanced": {
+   "image": 0.06
+  },
+  "ideogram-ai/ideogram-v4-quality": {
+   "image": 0.1
+  },
+  "ideogram-ai/layerize": {
+   "image": 0.09
+  },
+  "intelligent-utilities/html-to-image": {
+   "image": 0.001
+  },
+  "inworld/realtime-tts-1.5-max": {
+   "character": 3.5e-05
+  },
+  "inworld/realtime-tts-1.5-mini": {
+   "character": 1.5e-05
+  },
+  "inworld/realtime-tts-2": {
+   "character": 2.5e-05
+  },
+  "kwaivgi/kling-lip-sync": {
+   "video_second": 0.014
+  },
+  "kwaivgi/kling-v2.1-master": {
+   "video_second": 0.28
+  },
+  "kwaivgi/kling-v2.5-turbo-pro": {
+   "video_second": 0.07
+  },
+  "kwaivgi/kling-v4.5-preview": {
+   "video_second": 0.197
+  },
+  "lightricks/audio-to-video": {
+   "video_second": 0.1
+  },
+  "lightricks/ltx-2-distilled": {
+   "video_second": 0.02
+  },
+  "lightricks/ltx-2-fast": {
+   "video_second": 0.04
+  },
+  "lightricks/ltx-2-pro": {
+   "video_second": 0.06
+  },
+  "lightricks/ltx-2-retake": {
+   "video_second": 0.1
+  },
+  "lightricks/ltx-2.3-fast": {
+   "video_second": 0.06
+  },
+  "lightricks/ltx-2.3-pro": {
+   "video_second": 0.08
+  },
+  "lightricks/ltx-2.5-fast": {
+   "video_second": 0.06
+  },
+  "luma/photon": {
+   "image": 0.03
+  },
+  "luma/photon-flash": {
+   "image": 0.01
+  },
+  "luma/reframe-video": {
+   "video_second": 0.06
+  },
+  "meta/llama-2-13b": {
+   "input_token": 1e-07,
+   "output_token": 5e-07
+  },
+  "meta/llama-2-13b-chat": {
+   "input_token": 1e-07,
+   "output_token": 5e-07
+  },
+  "meta/llama-2-70b": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/llama-2-70b-chat": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/llama-2-7b": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "meta/llama-2-7b-chat": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "meta/llama-3-70b": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/llama-3-70b-instruct": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/llama-3-8b": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "meta/llama-3-8b-instruct": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "meta/llama-4-maverick-instruct": {
+   "input_token": 2.5e-07,
+   "output_token": 9.5e-07
+  },
+  "meta/llama-4-scout-instruct": {
+   "input_token": 1.7e-07,
+   "output_token": 6.5e-07
+  },
+  "meta/llama-guard-4-12b": {
+   "input_token": 2e-07,
+   "output_token": 2e-07
+  },
+  "meta/meta-llama-3-70b": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/meta-llama-3-70b-instruct": {
+   "input_token": 6.5e-07,
+   "output_token": 2.75e-06
+  },
+  "meta/meta-llama-3-8b": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "meta/meta-llama-3-8b-instruct": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "minimax/h3": {
+   "video_second": 0.13
+  },
+  "minimax/h3-highspeed": {
+   "video_second": 0.03
+  },
+  "minimax/h3-lite": {
+   "video_second": 0.02
+  },
+  "minimax/image-01": {
+   "image": 0.01
+  },
+  "minimax/speech-02-hd": {
+   "input_token": 0.0001
+  },
+  "minimax/speech-02-turbo": {
+   "input_token": 6e-05
+  },
+  "minimax/speech-2.6-hd": {
+   "input_token": 0.0001
+  },
+  "minimax/speech-2.6-turbo": {
+   "input_token": 6e-05
+  },
+  "minimax/speech-2.8-hd": {
+   "input_token": 0.0001
+  },
+  "minimax/speech-2.8-turbo": {
+   "input_token": 6e-05
+  },
+  "mistralai/mistral-7b-instruct-v0.2": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "mistralai/mistral-7b-v0.1": {
+   "input_token": 5e-08,
+   "output_token": 2.5e-07
+  },
+  "mistralai/mixtral-8x7b-instruct-v0.1": {
+   "input_token": 3e-07,
+   "output_token": 1e-06
+  },
+  "moonshotai/kimi-k2-thinking": {
+   "input_token": 6.6e-07,
+   "output_token": 2.7e-06
+  },
+  "moonshotai/kimi-k2.5": {
+   "input_token": 7.2e-07,
+   "output_token": 3.6e-06
+  },
+  "moonshotai/kimi-k2.6": {
+   "input_token": 9.5e-07,
+   "output_token": 4e-06
+  },
+  "nightmareai/real-esrgan": {
+   "image": 0.002
+  },
+  "openai/gpt-4.1": {
+   "input_token": 2e-06,
+   "output_token": 8e-06
+  },
+  "openai/gpt-4.1-mini": {
+   "input_token": 4e-07,
+   "output_token": 1.6e-06
+  },
+  "openai/gpt-4.1-nano": {
+   "input_token": 1e-07,
+   "output_token": 4e-07
+  },
+  "openai/gpt-4o": {
+   "input_token": 2.5e-06,
+   "output_token": 1e-05
+  },
+  "openai/gpt-4o-mini": {
+   "input_token": 1.5e-07,
+   "output_token": 6e-07
+  },
+  "openai/gpt-5": {
+   "input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "openai/gpt-5-mini": {
+   "input_token": 2.5e-07,
+   "output_token": 2e-06
+  },
+  "openai/gpt-5-nano": {
+   "input_token": 5e-08,
+   "output_token": 4e-07
+  },
+  "openai/gpt-5-pro": {
+   "input_token": 1.5e-05,
+   "output_token": 0.00012
+  },
+  "openai/gpt-5.1": {
+   "input_token": 1.25e-06,
+   "output_token": 1e-05
+  },
+  "openai/gpt-5.2": {
+   "input_token": 1.75e-06,
+   "output_token": 1.4e-05
+  },
+  "openai/gpt-5.4": {
+   "input_token": 2.5e-06,
+   "output_token": 1.5e-05
+  },
+  "openai/gpt-5.6-luna": {
+   "input_token": 1e-06,
+   "output_token": 6e-06
+  },
+  "openai/gpt-5.6-sol": {
+   "input_token": 2e-06,
+   "output_token": 1e-05
+  },
+  "openai/gpt-5.6-terra": {
+   "input_token": 2.5e-06,
+   "output_token": 1.5e-05
+  },
+  "openai/gpt-oss-120b": {
+   "input_token": 1.8e-07,
+   "output_token": 7.2e-07
+  },
+  "openai/gpt-oss-20b": {
+   "input_token": 9e-08,
+   "output_token": 3.6e-07
+  },
+  "openai/o1": {
+   "input_token": 1.5e-05,
+   "output_token": 6e-05
+  },
+  "openai/o1-mini": {
+   "input_token": 1.1e-06,
+   "output_token": 4.4e-06
+  },
+  "openai/o4-mini": {
+   "input_token": 1e-06,
+   "output_token": 4e-06
+  },
+  "perceptron-ai-inc/isaac-0.1": {
+   "input_token": 2.6e-07,
+   "output_token": 2.17e-06
+  },
+  "pixverse/lipsync": {
+   "video_second": 0.04
+  },
+  "pixverse/pixverse-v7": {
+   "video_second": 0.07112
+  },
+  "prunaai/flux-fast": {
+   "image": 0.005
+  },
+  "prunaai/flux-kontext-fast": {
+   "image": 0.01
+  },
+  "prunaai/hidream-l1-fast": {
+   "image": 0.005
+  },
+  "prunaai/p-image": {
+   "image": 0.005
+  },
+  "prunaai/p-image-edit": {
+   "image": 0.01
+  },
+  "prunaai/p-image-edit-lora": {
+   "image": 0.01
+  },
+  "prunaai/p-image-lora": {
+   "image": 0.005
+  },
+  "prunaai/p-video-2-pro-avatar": {
+   "video_second": 0.04
+  },
+  "prunaai/p-video-2-pro-lipsync": {
+   "video_second": 0.025
+  },
+  "prunaai/p-video-2-pro-replace": {
+   "video_second": 0.1
+  },
+  "prunaai/p-video-animate": {
+   "video_second": 0.03
+  },
+  "prunaai/p-video-avatar": {
+   "video_second": 0.025
+  },
+  "prunaai/p-video-replace": {
+   "video_second": 0.03
+  },
+  "prunaai/wan-2.2-image": {
+   "image": 0.02
+  },
+  "quiverai/arrow-1.1": {
+   "image": 0.2
+  },
+  "quiverai/arrow-1.1-max": {
+   "image": 0.25
+  },
+  "quiverai/arrow-1.1-max-vectorize": {
+   "image": 0.2
+  },
+  "quiverai/arrow-1.1-vectorize": {
+   "image": 0.15
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-fusion": {
+   "image": 0.03
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-next-scene": {
+   "image": 0.03
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-photo-to-anime": {
+   "image": 0.03
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-relight": {
+   "image": 0.03
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-skin": {
+   "image": 0.03
+  },
+  "qwen-edit-apps/qwen-image-edit-plus-lora-upscale": {
+   "image": 0.03
+  },
+  "qwen/qwen-edit-multiangle": {
+   "image": 0.03
+  },
+  "qwen/qwen-image": {
+   "image": 0.025
+  },
+  "qwen/qwen-image-2": {
+   "image": 0.035
+  },
+  "qwen/qwen-image-2-pro": {
+   "image": 0.075
+  },
+  "qwen/qwen-image-2512": {
+   "image": 0.02
+  },
+  "qwen/qwen-image-edit": {
+   "image": 0.03
+  },
+  "qwen/qwen-image-edit-2511": {
+   "image": 0.03
+  },
+  "qwen/qwen-image-edit-plus": {
+   "image": 0.03
+  },
+  "qwen/qwen-image-edit-plus-lora": {
+   "image": 0.03
+  },
+  "qwen/qwen3-235b-a22b-instruct-2507": {
+   "input_token": 2.64e-07,
+   "output_token": 1.06e-06
+  },
+  "qwen/qwen3-7-plus": {
+   "input_token": 2.76e-07,
+   "output_token": 1.101e-06
+  },
+  "qwen/qwen3-tts": {
+   "character": 2e-05
+  },
+  "recraft-ai/recraft-20b": {
+   "image": 0.022
+  },
+  "recraft-ai/recraft-20b-svg": {
+   "image": 0.044
+  },
+  "recraft-ai/recraft-creative-upscale": {
+   "image": 0.3
+  },
+  "recraft-ai/recraft-crisp-upscale": {
+   "image": 0.006
+  },
+  "recraft-ai/recraft-remove-background": {
+   "image": 0.01
+  },
+  "recraft-ai/recraft-v3": {
+   "image": 0.04
+  },
+  "recraft-ai/recraft-v3-svg": {
+   "image": 0.08
+  },
+  "recraft-ai/recraft-v4": {
+   "image": 0.04
+  },
+  "recraft-ai/recraft-v4-pro": {
+   "image": 0.25
+  },
+  "recraft-ai/recraft-v4-pro-svg": {
+   "image": 0.3
+  },
+  "recraft-ai/recraft-v4-styles-pro": {
+   "image": 0.1
+  },
+  "recraft-ai/recraft-v4-styles-pro-svg": {
+   "image": 0.12
+  },
+  "recraft-ai/recraft-v4-svg": {
+   "image": 0.08
+  },
+  "recraft-ai/recraft-v4.1": {
+   "image": 0.04
+  },
+  "recraft-ai/recraft-v4.1-pro": {
+   "image": 0.25
+  },
+  "recraft-ai/recraft-v4.1-pro-svg": {
+   "image": 0.25
+  },
+  "recraft-ai/recraft-v4.1-svg": {
+   "image": 0.04
+  },
+  "recraft-ai/recraft-v4.1-utility": {
+   "image": 0.04
+  },
+  "recraft-ai/recraft-v4.1-utility-pro": {
+   "image": 0.25
+  },
+  "recraft-ai/recraft-vectorize": {
+   "image": 0.01
+  },
+  "resemble-ai/chatterbox": {
+   "character": 2.5e-05
+  },
+  "resemble-ai/chatterbox-pro": {
+   "character": 4e-05
+  },
+  "resemble-ai/chatterbox-turbo": {
+   "character": 2.5e-05
+  },
+  "retro-diffusion/rd-animation": {
+   "image": 0.07
+  },
+  "runwayml/aleph-2": {
+   "video_second": 0.336
+  },
+  "runwayml/gen-4.5": {
+   "video_second": 0.12
+  },
+  "runwayml/gen4-image-turbo": {
+   "image": 0.03
+  },
+  "runwayml/gen4-turbo": {
+   "video_second": 0.05
+  },
+  "snowflake/snowflake-arctic-instruct": {
+   "input_token": 2e-05,
+   "output_token": 2e-05
+  },
+  "stability-ai/stable-diffusion-3": {
+   "image": 0.035
+  },
+  "stability-ai/stable-diffusion-3.5-large": {
+   "image": 0.065
+  },
+  "stability-ai/stable-diffusion-3.5-large-turbo": {
+   "image": 0.04
+  },
+  "stability-ai/stable-diffusion-3.5-medium": {
+   "image": 0.035
+  },
+  "sync/lipsync-2": {
+   "video_second": 0.05
+  },
+  "sync/lipsync-2-pro": {
+   "video_second": 0.08325
+  },
+  "sync/react-1": {
+   "video_second": 0.167
+  },
+  "tencent/hunyuan-image-2.1": {
+   "image": 0.02
+  },
+  "tencent/hunyuan-image-3": {
+   "image": 0.08
+  },
+  "veed/fabric-1.0": {
+   "video_second": 0.15
+  },
+  "wan-video/wan-2.2-s2v": {
+   "video_second": 0.02
+  },
+  "wan-video/wan-2.5-i2v": {
+   "video_second": 0.1
+  },
+  "wan-video/wan-2.5-i2v-fast": {
+   "video_second": 0.068
+  },
+  "wan-video/wan-2.5-t2v": {
+   "video_second": 0.05
+  },
+  "wan-video/wan-2.5-t2v-fast": {
+   "video_second": 0.068
+  },
+  "wan-video/wan-2.6-i2v": {
+   "video_second": 0.1
+  },
+  "wan-video/wan-2.6-t2v": {
+   "video_second": 0.1
+  },
+  "wan-video/wan-2.7-i2v": {
+   "video_second": 0.15
+  },
+  "wan-video/wan-2.7-image": {
+   "image": 0.03
+  },
+  "wan-video/wan-2.7-image-pro": {
+   "image": 0.03
+  },
+  "wan-video/wan-2.7-r2v": {
+   "video_second": 0.1
+  },
+  "wan-video/wan-2.7-t2v": {
+   "video_second": 0.1
+  },
+  "wan-video/wan-2.7-videoedit": {
+   "video_second": 0.1
+  },
+  "wan-video/wan2.6-i2v-flash": {
+   "video_second": 0.05
+  },
+  "wavespeedai/qwen-image": {
+   "image": 0.025
+  },
+  "wavespeedai/wan-2.1-i2v-480p": {
+   "video_second": 0.09
+  },
+  "wavespeedai/wan-2.1-i2v-720p": {
+   "video_second": 0.25
+  },
+  "wavespeedai/wan-2.1-t2v-480p": {
+   "video_second": 0.07
+  },
+  "wavespeedai/wan-2.1-t2v-720p": {
+   "video_second": 0.24
+  },
+  "xai/grok-4": {
+   "input_token": 7.2e-06,
+   "output_token": 3.6e-05
+  },
+  "xai/grok-imagine-image": {
+   "image": 0.02
+  },
+  "xai/grok-imagine-image-quality": {
+   "image": 0.06
+  },
+  "xai/grok-imagine-r2v": {
+   "video_second": 0.05
+  },
+  "xai/grok-imagine-video": {
+   "video_second": 0.07
+  },
+  "xai/grok-imagine-video-1.5": {
+   "video_second": 0.08
+  },
+  "xai/grok-imagine-video-extension": {
+   "video_second": 0.05
+  },
+  "xai/grok-text-to-speech": {
+   "character": 1.5e-05
+  }
+ },
+ "stability": {
+  "sd3": {
+   "image": 0.065
+  },
+  "sd3-large": {
+   "image": 0.065
+  },
+  "sd3-large-turbo": {
+   "image": 0.04
+  },
+  "sd3-medium": {
+   "image": 0.035
+  },
+  "sd3.5-large": {
+   "image": 0.065
+  },
+  "sd3.5-large-turbo": {
+   "image": 0.04
+  },
+  "sd3.5-medium": {
+   "image": 0.035
+  },
+  "stable-image-core": {
+   "image": 0.03
+  },
+  "stable-image-ultra": {
+   "image": 0.08
+  }
+ },
+ "xai": {
+  "grok-3-fast": {
+   "input_token": 5e-06,
+   "output_token": 2.5e-05
+  },
+  "grok-4.20": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-0309": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-0309-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-0309-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-0309": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-0309-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-0309-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-latest-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-latest-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-beta-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-0304": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-0304-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-0304-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-non-reasoning-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-experimental-beta-reasoning-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-0309": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-beta-0309": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-beta-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-experimental-beta-0304": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-experimental-beta-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-multi-agent-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-non-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-non-reasoning-gv2": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-non-reasoning-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-reasoning": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-reasoning-gv2": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.20-reasoning-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.3": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.3-latest": {
+   "input_token": 1.25e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2.5e-06
+  },
+  "grok-4.5": {
+   "input_token": 2e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 6e-06
+  },
+  "grok-4.5-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 6e-06
+  },
+  "grok-4.6": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "grok-4.6-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "grok-4.7": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "grok-4.7-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 5e-07,
+   "output_token": 6e-06
+  },
+  "grok-build-0.1": {
+   "input_token": 1e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-06
+  },
+  "grok-build-latest": {
+   "input_token": 2e-06,
+   "cached_input_token": 3e-07,
+   "output_token": 6e-06
+  },
+  "grok-code-fast": {
+   "input_token": 1e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-06
+  },
+  "grok-code-fast-1": {
+   "input_token": 1e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-06
+  },
+  "grok-code-fast-1-0825": {
+   "input_token": 1e-06,
+   "cached_input_token": 2e-07,
+   "output_token": 2e-06
+  },
+  "grok-imagine-image": {
+   "image": 0.02
+  },
+  "grok-imagine-image-2.0": {
+   "image": 0.06
+  },
+  "grok-imagine-image-2026-03-02": {
+   "image": 0.02
+  },
+  "grok-imagine-image-pro": {
+   "image": 0.04
+  },
+  "grok-imagine-image-quality": {
+   "image": 0.04
+  },
+  "grok-imagine-image-quality-20260403": {
+   "image": 0.04
+  },
+  "grok-imagine-image-quality-latest": {
+   "image": 0.04
+  },
+  "grok-imagine-video": {
+   "video_second": 0.05
+  },
+  "grok-imagine-video-1.5": {
+   "video_second": 0.08
+  },
+  "grok-imagine-video-1.5-2026-05-30": {
+   "video_second": 0.08
+  },
+  "grok-imagine-video-1.5-lite": {
+   "video_second": 0.02
+  },
+  "grok-imagine-video-1.5-preview": {
+   "video_second": 0.08
+  },
+  "grok-voice-transcribe-1.0": {
+   "audio_second": 2.778e-05
+  },
+  "grok-voice-transcribe-2.0": {
+   "audio_second": 2.778e-05
+  }
+ }
+}

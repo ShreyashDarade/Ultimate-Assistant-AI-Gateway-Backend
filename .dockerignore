@@ -1,0 +1,12 @@
+# Never bake secrets or local state into the image.
+.env
+.env.*
+.git
+.github
+.venv
+venv
+.daily-logs
+deploy
+docs
+**/__pycache__
+*.log

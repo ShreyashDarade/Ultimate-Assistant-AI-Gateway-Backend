@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  - alert-rules.yml
+
+# Alerts show in the Prometheus UI. To be notified, run Alertmanager with your own
+# receiver (Slack, PagerDuty, email) and add it under `alerting:` here.
+
+scrape_configs:
+  - job_name: gateway-api
+    static_configs:
+      - targets: ["app:8000"]
+  - job_name: gateway-worker
+    static_configs:
+      - targets: ["arq-worker:9100"]

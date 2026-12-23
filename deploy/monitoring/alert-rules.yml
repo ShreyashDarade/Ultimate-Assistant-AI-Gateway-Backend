@@ -1,0 +1,59 @@
+groups:
+  - name: gateway
+    rules:
+      - alert: InstanceDown
+        expr: up{job=~"gateway-.*"} == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $labels.job }} instance {{ $labels.instance }} is not responding"
+
+      - alert: DependencyDown
+        expr: sum by (instance) (increase(http_requests_total{endpoint="/health/ready", status="503"}[2m])) > 0
+        for: 1m
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $labels.instance }} cannot reach Postgres or Redis"
+
+      # 502 means an upstream model provider failed; ProviderErrors covers that.
+      - alert: HighErrorRate
+        expr: |
+          sum(rate(http_requests_total{status=~"5..", status!="502", endpoint!~"/health.*"}[5m]))
+            / sum(rate(http_requests_total{endpoint!~"/health.*|/metrics"}[5m])) > 0.01
+        for: 5m
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $value | humanizePercentage }} of requests are failing inside the gateway"
+
+      # Endpoints that wait for a model provider are excluded: the provider sets their speed.
+      - alert: SlowRequests
+        expr: |
+          histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{
+            endpoint=~"/api/v1/(auth|conversations|usage|admin).*"}[5m]))) > 0.5
+        for: 10m
+        labels: { severity: warning }
+        annotations:
+          summary: "95th percentile latency is {{ $value | humanizeDuration }} (target 500 ms)"
+
+      - alert: ProviderErrors
+        expr: |
+          sum by (provider) (rate(provider_requests_total{status="error"}[10m]))
+            / sum by (provider) (rate(provider_requests_total[10m])) > 0.2
+        for: 10m
+        labels: { severity: warning }
+        annotations:
+          summary: "{{ $labels.provider }} is failing {{ $value | humanizePercentage }} of calls"
+
+      - alert: CircuitBreakerOpen
+        expr: max by (provider) (circuit_breaker_open) == 1
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "Calls to {{ $labels.provider }} have been paused for 5 minutes"
+
+      - alert: JobQueueBacklog
+        expr: max(job_queue_depth) > 50
+        for: 10m
+        labels: { severity: warning }
+        annotations:
+          summary: "{{ $value }} background jobs are waiting; add workers"

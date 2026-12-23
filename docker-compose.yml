@@ -11,6 +11,8 @@ services:
         condition: service_healthy
       minio:
         condition: service_healthy
+      liquibase:
+        condition: service_completed_successfully
     volumes:
       - .:/app
     deploy:
@@ -41,6 +43,23 @@ services:
           memory: 1G
           cpus: "1.0"
     restart: unless-stopped
+
+  # One-shot: applies pending schema changes, then exits. app and arq-worker wait for it.
+  liquibase:
+    image: liquibase/liquibase:4.33.0
+    command: update
+    environment:
+      LIQUIBASE_COMMAND_URL: jdbc:postgresql://postgres:5432/ultimate_assistant
+      LIQUIBASE_COMMAND_USERNAME: postgres
+      LIQUIBASE_COMMAND_PASSWORD: postgres
+      LIQUIBASE_COMMAND_CHANGELOG_FILE: db.changelog-master.yaml
+      LIQUIBASE_SEARCH_PATH: /liquibase/changelog
+    volumes:
+      - ./app/db/liquibase/changelog:/liquibase/changelog:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
 
   redis:
     image: redis:7-alpine
@@ -84,16 +103,35 @@ services:
 
   arq-worker:
     build: .
-    command: arq app.workers.worker.WorkerSettings
+    command: arq app.background_jobs.worker_settings.WorkerSettings
     env_file: .env
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9100/metrics"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
     depends_on:
-      - redis
-      - postgres
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      liquibase:
+        condition: service_completed_successfully
     deploy:
       resources:
         limits:
           memory: 1G
           cpus: "1.0"
+    restart: unless-stopped
+
+  # Metrics and alerts: docker compose --profile monitoring up -d, then open localhost:9090
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitoring]
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./deploy/monitoring:/etc/prometheus:ro
     restart: unless-stopped
 
 volumes:

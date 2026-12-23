@@ -1,8 +1,8 @@
-from fastapi import HTTPException, Request
+from fastapi import Request
 from fastapi.responses import ORJSONResponse
 from starlette import status
 
-from app.core.logging import get_logger
+from app.core.observability.logging_setup import get_logger
 
 logger = get_logger(__name__)
 
@@ -21,6 +21,13 @@ class ProviderError(AppException):
         self.provider = provider
 
 
+class ProviderKeyRejected(ProviderError):
+    """The provider itself refused the API key."""
+
+    def __init__(self, provider: str):
+        super().__init__(provider, "The provider rejected this API key", 422)
+
+
 class ProviderKeyMissing(AppException):
     def __init__(self, provider: str):
         super().__init__(
@@ -32,6 +39,15 @@ class ProviderKeyMissing(AppException):
 class ProviderUnavailable(ProviderError):
     def __init__(self, provider: str):
         super().__init__(provider, "Provider is currently unavailable", 503)
+
+
+class BudgetExceeded(AppException):
+    def __init__(self, budget_of: str, limit: object):
+        whose = {"user": "your", "gateway_key": "this key's", "team": "the team's"}[budget_of]
+        super().__init__(
+            f"This request would pass {whose} monthly budget of ${limit}",
+            status.HTTP_402_PAYMENT_REQUIRED,
+        )
 
 
 class RateLimitExceeded(AppException):

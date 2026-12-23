@@ -1,0 +1,11 @@
+# Ordered list of schema changes. Append new files; never edit or reorder applied ones.
+databaseChangeLog:
+  - include:
+      file: 0001_baseline.sql
+      relativeToChangelogFile: true
+  - include:
+      file: 0002_message_tool_calls.sql
+      relativeToChangelogFile: true
+  - include:
+      file: 0003_gateway_keys_and_teams.sql
+      relativeToChangelogFile: true

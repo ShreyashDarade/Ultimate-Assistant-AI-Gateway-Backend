@@ -24,7 +24,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libpq5 curl && \
     rm -rf /var/lib/apt/lists/* && \
-    adduser --disabled-password --gecos "" appuser
+    adduser --disabled-password --gecos "" --uid 1000 appuser
 
 WORKDIR /app
 
@@ -40,11 +40,6 @@ USER appuser
 EXPOSE 8000
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
-    CMD curl -f http://localhost:8000/health || exit 1
+    CMD curl -f http://localhost:8000/health/ready || exit 1
 
-CMD ["gunicorn", "app.main:create_app", \
-     "--factory", \
-     "-k", "uvicorn.workers.UvicornWorker", \
-     "-w", "4", \
-     "--bind", "0.0.0.0:8000", \
-     "--access-logfile", "-"]
+CMD ["gunicorn", "-c", "gunicorn.conf.py", "app.main:create_app()"]

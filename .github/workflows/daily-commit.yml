@@ -1,0 +1,94 @@
+name: Daily Commit Automation
+
+# One day this adds a space to the end of 10 to 20 random files.
+# The next day it removes those spaces again. The files it changed are listed in
+# .daily-logs/last_update.json, which is how the next run knows what to undo.
+
+on:
+  schedule:
+    # Runs every day at 6:00 AM IST (00:30 UTC)
+    - cron: "30 0 * * *"
+
+  # Allows manual trigger from GitHub UI
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commit
+
+jobs:
+  daily-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git
+        run: |
+          git config --global user.name "${{ github.actor }}"
+          git config --global user.email "${{ github.actor }}@users.noreply.github.com"
+
+      - name: Add or remove spaces
+        env:
+          RUN_NUMBER: ${{ github.run_number }}
+          TRIGGERED_BY: ${{ github.event_name }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 - <<'PYTHON'
+          import json, os, random, subprocess
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          STATE = Path(".daily-logs/last_update.json")
+          # Only files where a space at the end changes nothing. Not SQL changelogs (Liquibase
+          # checks their checksum) and not workflows (this token may not change them).
+          PATTERNS = ["app/*.py", "*.md"]
+
+          previous = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+
+          if previous.get("action") == "added":
+              action, changed = "removed", []
+              for name in previous["files"]:
+                  path = Path(name)
+                  # Skip a file that was deleted or cleaned up by hand since yesterday.
+                  if path.exists() and path.read_bytes().endswith(b" "):
+                      path.write_bytes(path.read_bytes()[:-1])
+                      changed.append(name)
+          else:
+              action = "added"
+              tracked = subprocess.run(
+                  ["git", "ls-files", "--", *PATTERNS], capture_output=True, text=True, check=True
+              ).stdout.splitlines()
+              candidates = [n for n in tracked if not Path(n).read_bytes().endswith(b" ")]
+              count = min(random.randint(10, 20), len(candidates))
+              changed = sorted(random.sample(candidates, count))
+              for name in changed:
+                  with open(name, "ab") as file:
+                      file.write(b" ")
+
+          ist = timezone(timedelta(hours=5, minutes=30))
+          STATE.parent.mkdir(exist_ok=True)
+          STATE.write_text(json.dumps({
+              "last_updated": datetime.now(ist).strftime("%Y-%m-%d %H:%M:%S IST"),
+              "run_number": os.environ["RUN_NUMBER"],
+              "triggered_by": os.environ["TRIGGERED_BY"],
+              "repository": os.environ["REPOSITORY"],
+              "action": action,
+              "files": changed,
+          }, indent=2) + "\n", encoding="utf-8")
+          print(f"{action} a space in {len(changed)} files")
+          PYTHON
+
+      - name: Commit and Push Changes
+        run: |
+          git add --update
+          git add .daily-logs/last_update.json
+          git commit -m "🤖 Daily Update: $(TZ='Asia/Kolkata' date '+%Y-%m-%d') [automated]"
+          # Someone may have pushed since the checkout.
+          git pull --rebase
+          git push
