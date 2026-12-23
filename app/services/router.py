@@ -69,10 +69,13 @@ class ModalityRouter:
             preferred = [(p, m) for p, m in available if p == preferred_provider]
             if preferred:
                 available = preferred
+        named_model = None  # a model the caller named that is not in our catalogue
         if preferred_model:
+            named_model = preferred_model
             model_match = [(p, m) for p, m in available if m == preferred_model]
             if model_match:
                 available = model_match
+                named_model = None
 
         # 4. Rank by latency / error rate / cost
         if self.ranker and len(available) > 1:
@@ -86,12 +89,13 @@ class ModalityRouter:
                 continue
 
             api_key = await self.key_service.get_decrypted_key(user_id, provider_name)
-            req.model = req.model or model_id
+            # Each provider gets its own model id, or failover sends the wrong one.
+            attempt = req.model_copy(update={"model": named_model or model_id})
 
             start = time.monotonic()
             try:
                 result = await self._dispatch(
-                    provider, req, api_key, input_modality, output_modality
+                    provider, attempt, api_key, input_modality, output_modality
                 )
                 elapsed_ms = int((time.monotonic() - start) * 1000)
 

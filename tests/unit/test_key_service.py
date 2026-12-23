@@ -9,7 +9,7 @@ from app.core.security import decrypt_api_key, encrypt_api_key
 def set_master_key(monkeypatch):
     from cryptography.fernet import Fernet
     key = Fernet.generate_key().decode()
-    monkeypatch.setattr("app.core.config.settings.MASTER_ENCRYPTION_KEY", key)
+    monkeypatch.setattr("app.core.config.settings.MASTER_ENCRYPTION_KEYS", key)
 
 
 def test_encrypt_decrypt_roundtrip():

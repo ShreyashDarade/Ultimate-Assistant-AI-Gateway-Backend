@@ -6,7 +6,7 @@ Development: exports traces to the console.
 
 from opentelemetry import trace
 from opentelemetry.sdk.trace import TracerProvider
-from opentelemetry.sdk.trace.export import BatchSpanExporter, ConsoleSpanExporter
+from opentelemetry.sdk.trace.export import BatchSpanProcessor, ConsoleSpanExporter
 from prometheus_client import Counter, Gauge, Histogram
 
 from app.core.config import settings
@@ -78,12 +78,12 @@ def setup_telemetry() -> None:
                 OTLPSpanExporter,
             )
             otlp_exporter = OTLPSpanExporter(endpoint=settings.OTEL_EXPORTER_ENDPOINT)
-            provider.add_span_processor(BatchSpanExporter(otlp_exporter))
+            provider.add_span_processor(BatchSpanProcessor(otlp_exporter))
         except ImportError:
             # OTLP exporter not installed — fall back to console.
-            provider.add_span_processor(BatchSpanExporter(ConsoleSpanExporter()))
+            provider.add_span_processor(BatchSpanProcessor(ConsoleSpanExporter()))
     elif settings.DEBUG:
-        provider.add_span_processor(BatchSpanExporter(ConsoleSpanExporter()))
+        provider.add_span_processor(BatchSpanProcessor(ConsoleSpanExporter()))
 
     trace.set_tracer_provider(provider)
 

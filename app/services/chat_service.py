@@ -55,6 +55,7 @@ class ChatService:
             if guard_result.blocked:
                 from app.core.exceptions import AppException
                 raise AppException(
+                    "Request blocked by guardrails",
                     status_code=422,
                     detail="; ".join(guard_result.warnings),
                 )
