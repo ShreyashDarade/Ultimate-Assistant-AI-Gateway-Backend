@@ -45,3 +45,4 @@ async def generate_video(
         await statuses.update(job_id, status="failed", error=str(e))
         logger.error("video_gen_failed", job_id=job_id, error=str(e))
         raise
+ 

@@ -82,3 +82,4 @@ class ChatResponse(BaseModel):
     cached: bool = False
     finish_reason: str | None = None
     cached_input_tokens: int | None = None
+ 
