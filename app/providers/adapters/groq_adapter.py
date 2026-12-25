@@ -63,4 +63,3 @@ class GroqAdapter(OpenAICompatibleChat, BaseProvider, STTCapable):
         resp.raise_for_status()
         result = resp.json()
         return UnifiedResponse(content=result["text"], model=data["model"], provider="groq")
- 

@@ -79,4 +79,3 @@ class ProviderInfo(BaseModel):
     capabilities: list[str]
     status: str = "healthy"  # healthy / key_rejected / unavailable / disabled
     detail: str | None = None  # why models is empty, when it is
- 

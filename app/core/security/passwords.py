@@ -31,4 +31,3 @@ def validate_password_strength(password: str) -> list[str]:
     if not re.search(r"[!@#$%^&*(),.?\":{}|<>]", password):
         issues.append("Password must contain at least one special character")
     return issues
- 

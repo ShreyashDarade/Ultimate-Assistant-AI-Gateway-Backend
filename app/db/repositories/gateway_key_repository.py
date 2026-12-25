@@ -45,4 +45,3 @@ class GatewayKeyRepository:
         if team_id:
             query = query.where(GatewayKey.team_id == team_id)
         return list((await self.session.execute(query)).scalars().all())
- 

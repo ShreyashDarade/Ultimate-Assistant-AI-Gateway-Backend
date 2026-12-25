@@ -18,4 +18,3 @@ class File(Base, TimestampMixin):
     parsed_text: Mapped[str | None] = mapped_column(Text)
 
     user = relationship("User", back_populates="files")
- 

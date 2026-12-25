@@ -57,4 +57,3 @@ class StabilityAdapter(BaseProvider, ImageGenCapable):
             model=model,
             provider="stability",
         )
- 

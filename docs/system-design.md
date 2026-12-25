@@ -202,4 +202,3 @@ First-time setup needs two secrets: `gateway-env` (the values in `.env.example`)
 
 **Revisit when** peak load passes 100 requests per second, the database passes 500 GB, or users
 need a second region.
- 

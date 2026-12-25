@@ -26,4 +26,3 @@ class AddKeyResponse(KeyResponse):
     models: list[ModelInfo]
     models_status: str
     models_detail: str | None = None
- 
