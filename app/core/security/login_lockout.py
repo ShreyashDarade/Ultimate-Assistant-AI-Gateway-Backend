@@ -26,3 +26,4 @@ async def is_account_locked(email: str, redis: Redis) -> bool:
 async def clear_failed_logins(email: str, redis: Redis) -> None:
     """Clear the failed login counter on successful login."""
     await redis.delete(f"failed_login:{email}")
+ 

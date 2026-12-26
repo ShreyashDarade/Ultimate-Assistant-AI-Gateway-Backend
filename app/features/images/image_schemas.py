@@ -31,3 +31,4 @@ class VisionResponse(BaseModel):
     input_tokens: int | None = None
     output_tokens: int | None = None
     latency_ms: int | None = None
+ 

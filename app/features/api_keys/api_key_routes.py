@@ -95,3 +95,4 @@ async def delete_key(
     if not deleted:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Key not found")
     await audit.record(AuditEvent.API_KEY_DELETED, user_id, key_id=str(key_id))
+ 

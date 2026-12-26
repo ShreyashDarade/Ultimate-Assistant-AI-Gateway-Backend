@@ -68,3 +68,4 @@ if __name__ == "__main__":
         prices[provider] = dict(sorted({**models, **prices.get(provider, {})}.items()))
     PRICES_FILE.write_text(json.dumps(prices, indent=1) + "\n", encoding="utf-8", newline="\n")
     print({provider: len(models) for provider, models in prices.items()})
+ 

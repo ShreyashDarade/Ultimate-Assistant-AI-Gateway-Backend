@@ -161,3 +161,4 @@ class CohereAdapter(BaseProvider, ChatCapable, EmbedCapable):
             embeddings += data["embeddings"]["float"]
             tokens += data.get("meta", {}).get("billed_units", {}).get("input_tokens", 0)
         return embedding_response("cohere", model, embeddings, tokens or None)
+ 
