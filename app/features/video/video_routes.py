@@ -171,4 +171,3 @@ async def get_job_status(
         error=job.get("error"),
         progress=float(job["progress"]) if job.get("progress") else None,
     )
- 

@@ -28,4 +28,3 @@ def encrypt_api_key(plaintext: str) -> str:
 
 def decrypt_api_key(ciphertext: str) -> str:
     return _get_fernet().decrypt(ciphertext.encode()).decode()
- 

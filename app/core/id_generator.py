@@ -15,4 +15,3 @@ def generate_uuid() -> uuid.UUID:
 
 def generate_request_id() -> str:
     return f"req_{ULID()}"
- 

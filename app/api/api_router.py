@@ -42,4 +42,3 @@ for feature_router in (
     audit_log_router,
 ):
     api_router.include_router(feature_router)
- 

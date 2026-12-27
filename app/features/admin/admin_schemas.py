@@ -35,4 +35,3 @@ class SystemStatsResponse(BaseModel):
     total_providers: int
     total_models: int
     total_capabilities: int
- 
