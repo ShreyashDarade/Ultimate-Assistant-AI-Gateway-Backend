@@ -28,3 +28,4 @@ def setup_telemetry() -> None:
 
 def get_tracer(name: str) -> trace.Tracer:
     return trace.get_tracer(name)
+ 

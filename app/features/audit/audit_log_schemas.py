@@ -16,3 +16,4 @@ class AuditLogEntry(BaseModel):
     user_agent: str | None
     metadata_json: dict | None
     created_at: datetime
+ 

@@ -111,3 +111,4 @@ class GatewayKeyService:
         """Make the next request read the key from the database again."""
         if keys:
             await self.redis.delete(*(f"gateway_key:{k.key_hash}" for k in keys))
+ 

@@ -50,3 +50,4 @@ class XAIAdapter(OpenAICompatibleChat, BaseProvider, VisionCapable):
 
     async def image_to_text(self, req: UnifiedRequest, api_key: str) -> UnifiedResponse:
         return await self._ask_about_image(req, api_key)
+ 

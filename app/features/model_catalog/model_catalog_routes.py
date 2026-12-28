@@ -66,3 +66,4 @@ async def list_capabilities(
         for label in m.modalities:
             result.setdefault(label, []).append({"provider": m.provider, "model": m.id})
     return result
+ 
