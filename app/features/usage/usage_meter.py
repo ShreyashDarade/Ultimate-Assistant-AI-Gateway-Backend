@@ -201,4 +201,3 @@ def estimate_input_tokens(req: UnifiedRequest) -> int:
         characters += len(json.dumps(message.get("tool_calls") or ""))
     characters += len(json.dumps(req.tools)) if req.tools else 0
     return characters // CHARS_PER_TOKEN + 1 + images * TOKENS_PER_IMAGE
- 

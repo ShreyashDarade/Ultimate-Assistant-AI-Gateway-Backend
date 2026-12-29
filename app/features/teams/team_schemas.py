@@ -46,4 +46,3 @@ class TeamUsageItem(BaseModel):
     model: str
     total_requests: int
     total_cost_usd: float
- 

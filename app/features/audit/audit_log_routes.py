@@ -25,4 +25,3 @@ async def list_audit_logs(
 ):
     """Newest first. Filter by user or by action."""
     return await AuditLogRepository(session).search(user_id, action, limit, offset)
- 

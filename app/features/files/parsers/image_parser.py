@@ -13,4 +13,3 @@ def get_image_info(content: bytes) -> dict:
         "format": img.format,
         "mode": img.mode,
     }
- 
