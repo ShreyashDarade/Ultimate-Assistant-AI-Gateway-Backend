@@ -158,3 +158,4 @@ class OpenAIAdapter(OpenAICompatibleChat, BaseProvider, ImageGenCapable, VisionC
         return embedding_response(
             "openai", model, [item["embedding"] for item in ordered], data.get("usage", {}).get("total_tokens")
         )
+ 

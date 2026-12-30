@@ -32,3 +32,4 @@ class Usage(Base, TimestampMixin):
     cost: Mapped[Decimal] = mapped_column(Numeric(12, 6), default=0)
     estimated_cost_usd: Mapped[Decimal] = mapped_column(Numeric(12, 8), default=0)
     latency_ms: Mapped[int] = mapped_column(Integer, default=0)
+ 

@@ -43,3 +43,4 @@ class VideoJobService:
         if not job or job.get("user_id") != str(user_id):
             raise NotFoundError("Job", job_id)
         return job
+ 

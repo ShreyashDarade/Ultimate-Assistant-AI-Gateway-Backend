@@ -111,3 +111,4 @@ def _to_chunk(data: dict) -> Chunk | None:
     )
     has_news = chunk.content or chunk.finish_reason or chunk.tool_calls or usage
     return chunk if has_news else None
+ 

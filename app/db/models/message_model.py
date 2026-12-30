@@ -30,3 +30,4 @@ class Message(Base, TimestampMixin):
     )
 
     conversation = relationship("Conversation", back_populates="messages")
+ 

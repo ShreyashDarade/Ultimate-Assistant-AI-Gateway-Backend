@@ -49,3 +49,4 @@ async def metrics(request: Request) -> Response:
     except Exception:
         pass  # Redis is down: still report process metrics, which the alerts need most
     return Response(body, media_type=CONTENT_TYPE_LATEST)
+ 
