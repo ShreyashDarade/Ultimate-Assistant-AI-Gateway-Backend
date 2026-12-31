@@ -89,4 +89,3 @@ class ElevenLabsAdapter(BaseProvider, TTSCapable, STTCapable):
             model=data["model_id"],
             provider="elevenlabs",
         )
- 

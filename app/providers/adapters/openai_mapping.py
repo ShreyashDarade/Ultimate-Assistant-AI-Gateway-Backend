@@ -31,4 +31,3 @@ def to_stt_request(req: UnifiedRequest, model: str | None = None) -> dict:
     return {
         "model": model or req.model or "whisper-1",
     }
- 
