@@ -377,3 +377,4 @@ class ModalityRouter:
             return await provider.image_to_video(req, api_key)
 
         raise CapabilityNotSupported(input_mod, output_mod)
+ 

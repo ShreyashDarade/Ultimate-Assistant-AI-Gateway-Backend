@@ -78,3 +78,4 @@ class ProviderRegistry:
 
         key = (Modality(input_mod), Modality(output_mod))
         return self.capability_map.get(key, [])
+ 

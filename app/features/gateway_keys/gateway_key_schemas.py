@@ -36,3 +36,4 @@ class GatewayKeyResponse(BaseModel):
 
 class CreatedGatewayKeyResponse(GatewayKeyResponse):
     key: str = Field(description="The key itself. Shown only now: the gateway keeps just a hash of it")
+ 
