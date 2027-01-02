@@ -168,4 +168,3 @@ async def speech_to_text(
         input_tokens=result.input_tokens,
         latency_ms=result.latency_ms,
     )
- 

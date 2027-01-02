@@ -19,4 +19,3 @@ class EmbeddingResponse(BaseModel):
     provider: str | None = None
     input_tokens: int | None = None
     dimensions: int | None = None
- 

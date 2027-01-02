@@ -68,4 +68,3 @@ class RateLimiter:
             per_minute, per_minute / 60, time.time(), cost, int(force),
         )
         return bool(int(allowed)), float(level)
- 

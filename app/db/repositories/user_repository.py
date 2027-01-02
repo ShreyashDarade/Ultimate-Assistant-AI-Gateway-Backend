@@ -32,4 +32,3 @@ class UserRepository:
     async def update(self, user: User) -> User:
         await self.session.flush()
         return user
- 

@@ -14,4 +14,3 @@ class TeamMember(Base, TimestampMixin):
         ForeignKey("users.id", ondelete="CASCADE"), primary_key=True, index=True
     )
     role: Mapped[str] = mapped_column(String(20))  # owner / member
- 

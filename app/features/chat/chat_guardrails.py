@@ -153,4 +153,3 @@ def _report(kind: str, action: str) -> None:
     # Never the text itself: logging it would leak what the guardrail protects.
     GUARDRAIL_HITS.labels(kind=kind, action=action).inc()
     logger.warning("guardrail_hit", kind=kind, action=action)
- 

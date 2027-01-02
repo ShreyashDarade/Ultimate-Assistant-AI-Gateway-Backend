@@ -141,4 +141,3 @@ def _to_response(user: User) -> AdminUserResponse:
         monthly_budget_usd=user.monthly_budget_usd,
         created_at=str(user.created_at),
     )
- 

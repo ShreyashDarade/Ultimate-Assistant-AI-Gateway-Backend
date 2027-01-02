@@ -690,4 +690,3 @@ Never edit a changeset that has already been applied. Liquibase checks its check
 ## 📜 License
 
 MIT License — see [LICENSE](LICENSE) for details.
- 
